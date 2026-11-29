@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     siteName: "IPTV",
     images: [
       {
-        url: "https://iptv.usama.dev/opengraph-image",
+        url: "https://iptv.usama.dev/og-image.png",
         width: 1200,
         height: 630,
         alt: "IPTV - Live TV & Streaming (Landscape)",
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     title: "IPTV - Live TV & Streaming",
     description:
       "Stream live IPTV channels, movies, sports, documentaries, and international broadcasts with a sleek modern player.",
-    images: ["https://iptv.usama.dev/opengraph-image"],
+    images: ["https://iptv.usama.dev/og-image.png"],
   },
   robots: {
     index: true,

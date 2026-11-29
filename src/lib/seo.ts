@@ -70,11 +70,24 @@ export function getChannelBySlug(slug: string, allChannels: IPTVChannel[] = DEFA
   return undefined;
 }
 
+function buildChannelDescription(channel: IPTVChannel): string {
+  const custom = channel.description?.trim();
+  if (custom && custom.length >= 120) return custom.slice(0, 159);
+  const group = channel.group || "live TV";
+  const quality = channel.quality ? ` in ${channel.quality}` : " in HD";
+  const country = channel.country ? ` from ${channel.country}` : "";
+  const language = channel.language ? ` (${channel.language})` : "";
+  const base =
+    custom ||
+    `Watch ${channel.name} live${quality} on IPTV.usama.dev. Stream free ${group} television online${country}${language}.`;
+  if (base.length >= 120) return base.slice(0, 159);
+  const pad = ` Available 24/7 on any device with no signup required.`;
+  return (base + pad).slice(0, 159);
+}
+
 export function generateChannelMetadata(channel: IPTVChannel): Metadata {
   const title = `Watch ${channel.name} Live Online - IPTV`;
-  const description =
-    channel.description ||
-    `Stream ${channel.name} live in HD quality on IPTV. Watch ${channel.group} television online for free.`;
+  const description = buildChannelDescription(channel);
   const channelUrl = `${BASE_URL}/watch/${getChannelSlug(channel)}/`;
   const ogImage = channel.backdrop || `${BASE_URL}/og-image.png`;
 
@@ -115,21 +128,18 @@ export function generateChannelJsonLd(channel: IPTVChannel) {
     "@context": "https://schema.org",
     "@type": "BroadcastEvent",
     name: `${channel.name} Live Stream`,
-    description:
-      channel.description ||
-      `Live TV broadcast stream of ${channel.name} on ${channel.group} network.`,
+    description: buildChannelDescription(channel),
     isLiveBroadcast: true,
     startDate: new Date().toISOString(),
     url: channelUrl,
     video: {
       "@type": "VideoObject",
       name: channel.name,
-      description: channel.description || `Live stream of ${channel.name}`,
+      description: buildChannelDescription(channel),
       thumbnailUrl: [
-        `${channelUrl}/opengraph-image`,
         ...(channel.backdrop ? [channel.backdrop] : []),
         ...(channel.logo ? [channel.logo] : []),
-        `${BASE_URL}/opengraph-image`,
+        `${BASE_URL}/og-image.png`,
       ],
       uploadDate: "2024-01-01T00:00:00Z",
       contentUrl: channel.url,

@@ -13,7 +13,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "English",
     featured: true,
     description: "Experience the universe live from the International Space Station, rocket launches, deep-space explorations, and scientific missions with official NASA coverage.",
-    backdrop: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=70&w=1200&auto=format&fit=crop",
   },
   {
     id: "redbull-tv",
@@ -26,7 +26,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "English",
     featured: true,
     description: "High adrenaline action sports, live world cup events, extreme outdoor adventures, motorsport rallies, and ground-breaking documentaries.",
-    backdrop: "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?q=70&w=1200&auto=format&fit=crop",
   },
   {
     id: "al-jazeera-en",
@@ -39,7 +39,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "English",
     featured: true,
     description: "Unbiased global breaking news coverage, investigative reports, in-depth analysis, and international debates around the clock.",
-    backdrop: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=70&w=1200&auto=format&fit=crop",
   },
   {
     id: "abc-news-live",
@@ -52,7 +52,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "English",
     featured: true,
     description: "24/7 breaking news coverage, live special reports, and in-depth journalism from ABC News.",
-    backdrop: "https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1495020689067-958852a7765e?q=70&w=1200&auto=format&fit=crop",
   },
 
   // PAKISTAN LIVE STREAMS
@@ -67,7 +67,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "Urdu",
     featured: true,
     description: "Pakistan's premier tourism, nature, culture, and heritage satellite television channel in crystal clear 1080p.",
-    backdrop: "https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?q=60&w=1000&auto=format&fit=crop",
   },
   {
     id: "dunya-news-pk",
@@ -80,7 +80,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "Urdu",
     featured: false,
     description: "24/7 breaking news, current affairs, talk shows, political analysis, and live updates from across Pakistan.",
-    backdrop: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=70&w=1200&auto=format&fit=crop",
   },
   {
     id: "abn-urdu-pk",
@@ -93,7 +93,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "Urdu",
     featured: false,
     description: "Live Urdu satellite broadcast featuring community news, global bulletins, and lifestyle coverage.",
-    backdrop: "https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1495020689067-958852a7765e?q=70&w=1200&auto=format&fit=crop",
   },
 
   // ENTERTAINMENT & MOVIES
@@ -108,7 +108,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "English",
     featured: true,
     description: "Iconic cinematic hits, blockbuster movies, and classic 2000s entertainment around the clock.",
-    backdrop: "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=70&w=1200&auto=format&fit=crop",
   },
   {
     id: "90s-throwback-movies",
@@ -121,7 +121,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "English",
     featured: false,
     description: "Retro 90s cinema, cult film favorites, beloved comedies, and nostalgic cinema classics.",
-    backdrop: "https://images.unsplash.com/photo-1518173946687-a4c8a383392e?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=70&w=1200&auto=format&fit=crop",
   },
   {
     id: "50-cent-action",
@@ -134,7 +134,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "English",
     featured: false,
     description: "High-octane action thrillers, martial arts showdowns, heist flicks, and pulse-pounding drama.",
-    backdrop: "https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1485846234645-a62644f84728?q=70&w=1200&auto=format&fit=crop",
   },
 
   // SPORTS
@@ -149,7 +149,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "English",
     featured: false,
     description: "High-stakes tournament poker series, championship finals, celebrity showdowns, and iconic player profiles.",
-    backdrop: "https://images.unsplash.com/photo-1511193311914-0346f16efe90?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1511193311914-0346f16efe90?q=70&w=1200&auto=format&fit=crop",
   },
 
   // TECH & NATURE
@@ -164,7 +164,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     language: "English",
     featured: true,
     description: "Live African safaris, wilderness game drives, magnificent wildlife tracking in real-time with expert naturalists.",
-    backdrop: "https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=1920&auto=format&fit=crop",
+    backdrop: "https://images.unsplash.com/photo-1516426122078-c23e76319801?q=70&w=1200&auto=format&fit=crop",
   }
 ];
 

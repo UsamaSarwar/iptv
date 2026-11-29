@@ -220,7 +220,7 @@
       "language": "English",
       "featured": true,
       "description": "Experience the universe live from the International Space Station, rocket launches, deep-space explorations, and scientific missions with official NASA coverage.",
-      "backdrop": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "redbull-tv",
@@ -233,7 +233,7 @@
       "language": "English",
       "featured": true,
       "description": "High adrenaline action sports, live world cup events, extreme outdoor adventures, motorsport rallies, and ground-breaking documentaries.",
-      "backdrop": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "al-jazeera-en",
@@ -246,7 +246,7 @@
       "language": "English",
       "featured": true,
       "description": "Unbiased global breaking news coverage, investigative reports, in-depth analysis, and international debates around the clock.",
-      "backdrop": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "abc-news-live",
@@ -259,7 +259,7 @@
       "language": "English",
       "featured": true,
       "description": "24/7 breaking news coverage, live special reports, and in-depth journalism from ABC News.",
-      "backdrop": "https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1495020689067-958852a7765e?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "discover-pakistan",
@@ -272,7 +272,7 @@
       "language": "Urdu",
       "featured": true,
       "description": "Pakistan's premier tourism, nature, culture, and heritage satellite television channel in crystal clear 1080p.",
-      "backdrop": "https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?q=60&w=1000&auto=format&fit=crop"
     },
     {
       "id": "dunya-news-pk",
@@ -285,7 +285,7 @@
       "language": "Urdu",
       "featured": false,
       "description": "24/7 breaking news, current affairs, talk shows, political analysis, and live updates from across Pakistan.",
-      "backdrop": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "abn-urdu-pk",
@@ -298,7 +298,7 @@
       "language": "Urdu",
       "featured": false,
       "description": "Live Urdu satellite broadcast featuring community news, global bulletins, and lifestyle coverage.",
-      "backdrop": "https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1495020689067-958852a7765e?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "00s-replay-movies",
@@ -311,7 +311,7 @@
       "language": "English",
       "featured": true,
       "description": "Iconic cinematic hits, blockbuster movies, and classic 2000s entertainment around the clock.",
-      "backdrop": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "90s-throwback-movies",
@@ -324,7 +324,7 @@
       "language": "English",
       "featured": false,
       "description": "Retro 90s cinema, cult film favorites, beloved comedies, and nostalgic cinema classics.",
-      "backdrop": "https://images.unsplash.com/photo-1518173946687-a4c8a383392e?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "50-cent-action",
@@ -337,7 +337,7 @@
       "language": "English",
       "featured": false,
       "description": "High-octane action thrillers, martial arts showdowns, heist flicks, and pulse-pounding drama.",
-      "backdrop": "https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1485846234645-a62644f84728?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "world-poker-tour",
@@ -350,7 +350,7 @@
       "language": "English",
       "featured": false,
       "description": "High-stakes tournament poker series, championship finals, celebrity showdowns, and iconic player profiles.",
-      "backdrop": "https://images.unsplash.com/photo-1511193311914-0346f16efe90?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1511193311914-0346f16efe90?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "wild-earth",
@@ -363,7 +363,7 @@
       "language": "English",
       "featured": true,
       "description": "Live African safaris, wilderness game drives, magnificent wildlife tracking in real-time with expert naturalists.",
-      "backdrop": "https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=1920&auto=format&fit=crop"
+      "backdrop": "https://images.unsplash.com/photo-1516426122078-c23e76319801?q=70&w=1200&auto=format&fit=crop"
     },
     {
       "id": "2gb-1080p--96tg",
@@ -1566,7 +1566,7 @@
       "id": "antena-3-cnn-1080p--i53q",
       "name": "Antena 3 CNN (1080p)",
       "group": "News",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "https://live3vox.antenaplay.ro/a3free/a3free.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
@@ -1575,7 +1575,7 @@
       "id": "antena-3-cnn-hd-1080i--xl6u",
       "name": "Antena 3 CNN HD (1080i)",
       "group": "News",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
@@ -1593,7 +1593,7 @@
       "id": "antena-3-suceava-576i--gp1p",
       "name": "Antena 3 Suceava (576i)",
       "group": "News",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/65/Antena_3_Suceava_slogan.svg/revision/latest/scale-to-width-down/1000?cb=20240522203102",
+      "logo": "/icon-192.png",
       "url": "https://livestream.a3sv.ro/master.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
@@ -2520,7 +2520,7 @@
       "id": "cbs-news-bay-area-720p--sn3q",
       "name": "CBS News Bay Area (720p)",
       "group": "News",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1a/Logo-cbsn-bayarea-1920x1080.jpg/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
@@ -5625,7 +5625,7 @@
       "id": "markiza-tn-live-feuc",
       "name": "Markiza TN Live",
       "group": "News",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/4e/TNLive2026.svg/revision/latest?cb=20261015062138",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc12/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on News network."
@@ -7587,7 +7587,7 @@
       "id": "protv-news-sqju",
       "name": "PROTV News",
       "group": "News",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/85/Pro_TV_News_%282017%29.png/revision/latest?cb=20171005155753",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-voyo-news/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on News network."
@@ -10656,7 +10656,7 @@
       "id": "abc-kids-nae3",
       "name": "ABC Kids",
       "group": "Kids",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "https://c.mjh.nz/abc-kids.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
@@ -11547,7 +11547,7 @@
       "id": "antenaplay-events-576p-not-24-7--zoqq",
       "name": "AntenaPlay Events (576p) [Not 24/7]",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145",
+      "logo": "/icon-192.png",
       "url": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -12033,7 +12033,7 @@
       "id": "axn-crime-vjn4",
       "name": "AXN Crime",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/13/AXNCRIME_2026_V_WHITE_VIOLET_RGB_HERO_01.svg/revision/latest?cb=20260808120407",
+      "logo": "/icon-192.png",
       "url": "http://88.212.7.14/live/viasat_film/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -13788,7 +13788,7 @@
       "id": "buzzr-1080p--yitz",
       "name": "Buzzr (1080p)",
       "group": "Entertainment",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/12/0mk7F5ao.png/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
@@ -14445,7 +14445,7 @@
       "id": "cbs-kmov-1080p-geo-blocked--ppfn",
       "name": "CBS KMOV (1080p) [Geo-blocked]",
       "group": "General",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/9/91/KMOV_(2023).svg/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "https://amg00312-amg00312c44-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c44-amgplt0022/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
@@ -14913,7 +14913,7 @@
       "id": "charge-1080p--n63i",
       "name": "Charge! (1080p)",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/Charge!_network_logo.png/revision/latest/scale-to-width-down/512/",
+      "logo": "/icon-192.png",
       "url": "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -14976,7 +14976,7 @@
       "id": "chefi-ro-hd-1080i--i1ou",
       "name": "Chefi.ro HD (1080i)",
       "group": "Cooking",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1c/Chefi.ro_2026.png",
+      "logo": "/icon-192.png",
       "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Cooking network."
@@ -15039,7 +15039,7 @@
       "id": "cindie-tv-1080p--1nz2",
       "name": "CINDIE TV (1080p)",
       "group": "Movies",
-      "logo": "https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png",
+      "logo": "/icon-192.png",
       "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -15885,7 +15885,7 @@
       "id": "create-1080p--gog8",
       "name": "Create (1080p)",
       "group": "Education",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/43/Create_TV_2006.svg/revision/latest/smart/width/386/height/259?cb=20240205233457",
+      "logo": "/icon-192.png",
       "url": "https://create.lls.pbs.org/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Education network."
@@ -15894,7 +15894,7 @@
       "id": "create-wmpt-720p--6rme",
       "name": "Create WMPT (720p)",
       "group": "Education",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/43/Create_TV_2006.svg/revision/latest/smart/width/386/height/259?cb=20240205233457",
+      "logo": "/icon-192.png",
       "url": "https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Education network."
@@ -18432,7 +18432,7 @@
       "id": "formula-1-antenaplay-576p-not-24-7--r7by",
       "name": "Formula 1 AntenaPlay (576p) [Not 24/7]",
       "group": "Sports",
-      "logo": "https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png",
+      "logo": "/icon-192.png",
       "url": "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -18486,7 +18486,7 @@
       "id": "fox-united-states-kbsi-720p-not-24-7--a2xz",
       "name": "Fox (United States) KBSI (720p) [Not 24/7]",
       "group": "General",
-      "logo": "https://static.wikia.nocookie.net/tvstations/images/8/8e/KBSIO6.png",
+      "logo": "/icon-192.png",
       "url": "https://live.field59.com/kbsi/kbsi1/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
@@ -19962,7 +19962,7 @@
       "id": "hgtv-romania-576i--4fz1",
       "name": "HGTV (Romania) (576i)",
       "group": "Lifestyle",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/HGTV_2015_Blue.svg/revision/latest?cb=20170704124128",
+      "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Lifestyle network."
@@ -21267,7 +21267,7 @@
       "id": "kentucky-educational-television-wkmj-tv-480p--wqwi",
       "name": "Kentucky Educational Television WKMJ-TV (480p)",
       "group": "Undefined",
-      "logo": "https://static.wikia.nocookie.net/tvstations/images/2/29/WKLE.png/revision/latest?cb=20210528010650",
+      "logo": "/icon-192.png",
       "url": "https://2-fss-1.streamhoster.com/pl_122/amlst:200914-2942150/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Undefined network."
@@ -21276,7 +21276,7 @@
       "id": "kentucky-educational-television-wkpc-tv-480p--5v47",
       "name": "Kentucky Educational Television WKPC-TV (480p)",
       "group": "Undefined",
-      "logo": "https://static.wikia.nocookie.net/tvstations/images/2/29/WKLE.png/revision/latest?cb=20210528010650",
+      "logo": "/icon-192.png",
       "url": "https://2-fss-2.streamhoster.com/pl_132/amlst:200914-1315486/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Undefined network."
@@ -22680,7 +22680,7 @@
       "id": "merit-street-1080p--mbca",
       "name": "Merit Street (1080p)",
       "group": "Entertainment",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1d/Merit_Street_Media_2024_1.svg/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "https://d9069ugodwkju.cloudfront.net/Merit_Street.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
@@ -23346,7 +23346,7 @@
       "id": "mr-bean-animated-1080p--ijwt",
       "name": "Mr Bean Animated (1080p)",
       "group": "Animation;Kids",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
+      "logo": "/icon-192.png",
       "url": "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Animation;Kids network."
@@ -23472,7 +23472,7 @@
       "id": "mtv-india-international-576p--f21l",
       "name": "MTV (India) International (576p)",
       "group": "Entertainment",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a5/MTV_India_2022.svg/revision/latest?cb=20250206154414",
+      "logo": "/icon-192.png",
       "url": "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
@@ -24525,7 +24525,7 @@
       "id": "nhl-antenaplay-576p-not-24-7--1c06",
       "name": "NHL AntenaPlay (576p) [Not 24/7]",
       "group": "Sports",
-      "logo": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
+      "logo": "/icon-192.png",
       "url": "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -24759,7 +24759,7 @@
       "id": "nicktoons-romania-576p--h3do",
       "name": "Nicktoons (Romania) (576p)",
       "group": "Kids",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/71/NickToons_US_2023_Splat_Variant.png/revision/latest?cb=20251214221939",
+      "logo": "/icon-192.png",
       "url": "http://91.235.165.117:8001/play/a061/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
@@ -27351,7 +27351,7 @@
       "id": "pro-tv-hd-1080p--me19",
       "name": "PRO TV HD (1080p)",
       "group": "Undefined",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8a/Pro_TV_Aug_2025.svg/revision/latest/scale-to-width-down/1000?cb=20250810105837",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Undefined network."
@@ -27360,7 +27360,7 @@
       "id": "pro-tv-international-mns8",
       "name": "PRO TV International",
       "group": "Undefined",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/4f/PRO_TV_Interna%C8%9Bional_%282017%29.svg/revision/latest/scale-to-width-down/1000?cb=20220821114700",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Undefined network."
@@ -27522,7 +27522,7 @@
       "id": "qvc2-720p--8x5w",
       "name": "QVC2 (720p)",
       "group": "Shop",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ab/QVC2_%282017%29.svg/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Shop network."
@@ -28332,7 +28332,7 @@
       "id": "romantic-fm-576i--xc13",
       "name": "Romantic FM (576i)",
       "group": "Music",
-      "logo": "https://assets.antenaplay.ro/2023/08/16/u0AuO3YCe1bdz3xSHgeK.png",
+      "logo": "/icon-192.png",
       "url": "https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -29349,7 +29349,7 @@
       "id": "skyshowtime-1-d68n",
       "name": "SkyShowtime 1",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",
+      "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -29358,7 +29358,7 @@
       "id": "skyshowtime-2-o181",
       "name": "SkyShowtime 2",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",
+      "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -32301,7 +32301,7 @@
       "id": "trace-uk-1080p--5y29",
       "name": "Trace UK (1080p)",
       "group": "Music",
-      "logo": "https://a.jsrdn.com/hls/23073/trace-uk/logo_20240627_183320_70.png",
+      "logo": "/icon-192.png",
       "url": "https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -33741,7 +33741,7 @@
       "id": "viasat-kino-romania-576i--f807",
       "name": "Viasat Kino (Romania) (576i)",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",
+      "logo": "/icon-192.png",
       "url": "http://91.235.165.117:8001/play/a055/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -33822,7 +33822,7 @@
       "id": "voyo-events-576i-not-24-7--iy11",
       "name": "Voyo Events (576i) [Not 24/7]",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/df/Voyo_2026.svg/revision/latest/scale-to-width-down/1000?cb=20261006171646",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -35775,7 +35775,7 @@
       "id": "cinemaraton-plus-1080i--5m4i",
       "name": "Cinemaraton Plus (1080i)",
       "group": "Movies",
-      "logo": "https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png",
+      "logo": "/icon-192.png",
       "url": "https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -36756,7 +36756,7 @@
       "id": "hbo-2-czech-republic--lyjr",
       "name": "HBO 2 (Czech Republic)",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226",
+      "logo": "/icon-192.png",
       "url": "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -36792,7 +36792,7 @@
       "id": "hbo-3-czech-republic--kga1",
       "name": "HBO 3 (Czech Republic)",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202",
+      "logo": "/icon-192.png",
       "url": "http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -36801,7 +36801,7 @@
       "id": "hbo-czech-republic--txgv",
       "name": "HBO (Czech Republic)",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924",
+      "logo": "/icon-192.png",
       "url": "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -37719,7 +37719,7 @@
       "id": "nostalgia-tv-1080p--iahe",
       "name": "Nostalgia TV (1080p)",
       "group": "Movies",
-      "logo": "https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png",
+      "logo": "/icon-192.png",
       "url": "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -38565,7 +38565,7 @@
       "id": "pro-cinema-1080p--alwr",
       "name": "Pro Cinema (1080p)",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -38979,7 +38979,7 @@
       "id": "sky-cinema-action-sgut",
       "name": "Sky Cinema Action",
       "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png",
+      "logo": "/icon-192.png",
       "url": "http://109.169.87.42:8080/stream/26/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -38988,7 +38988,7 @@
       "id": "sky-cinema-collection-9l24",
       "name": "Sky Cinema Collection",
       "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png",
+      "logo": "/icon-192.png",
       "url": "http://109.169.87.42:8080/stream/18/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -38997,7 +38997,7 @@
       "id": "sky-cinema-due-tiga",
       "name": "Sky Cinema Due",
       "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_-_Logo_2021.svg/960px-Sky_Cinema_Due_-_Logo_2021.svg.png",
+      "logo": "/icon-192.png",
       "url": "http://109.169.87.42:8080/stream/10/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -39006,7 +39006,7 @@
       "id": "sky-cinema-family-9fr6",
       "name": "Sky Cinema Family",
       "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Cinema_Family_-_Logo_2021.svg/960px-Sky_Cinema_Family_-_Logo_2021.svg.png",
+      "logo": "/icon-192.png",
       "url": "http://109.169.87.42:8080/stream/22/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -39015,7 +39015,7 @@
       "id": "sky-cinema-suspense-47av",
       "name": "Sky Cinema Suspense",
       "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Sky_Cinema_Suspense_-_Logo_2021.svg/960px-Sky_Cinema_Suspense_-_Logo_2021.svg.png",
+      "logo": "/icon-192.png",
       "url": "http://109.169.87.42:8080/stream/30/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -39024,7 +39024,7 @@
       "id": "sky-cinema-uno-ugh8",
       "name": "Sky Cinema Uno",
       "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Sky_Cinema_Uno_-_Logo_2021.svg/960px-Sky_Cinema_Uno_-_Logo_2021.svg.png",
+      "logo": "/icon-192.png",
       "url": "http://109.169.87.42:8080/stream/2/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -39672,7 +39672,7 @@
       "id": "warner-tv-czech-republic--uufy",
       "name": "Warner TV (Czech Republic)",
       "group": "Movies",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400",
+      "logo": "/icon-192.png",
       "url": "http://88.212.15.50/live/warner_tv/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -40023,7 +40023,7 @@
       "id": "bein-sports-1-turk-1080p--gmrz",
       "name": "beIN Sports 1 Turk (1080p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
+      "logo": "/icon-192.png",
       "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40131,7 +40131,7 @@
       "id": "canal-sport-2-sk-zx09",
       "name": "Canal+ Sport 2 SK",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40140,7 +40140,7 @@
       "id": "canal-sport-3-sk-9dmb",
       "name": "Canal+ Sport 3 SK",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40149,7 +40149,7 @@
       "id": "canal-sport-4-sk-82t6",
       "name": "Canal+ Sport 4 SK",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40158,7 +40158,7 @@
       "id": "canal-sport-5-sk-vevv",
       "name": "Canal+ Sport 5 SK",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40167,7 +40167,7 @@
       "id": "canal-sport-6-sk-tojx",
       "name": "Canal+ Sport 6 SK",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40176,7 +40176,7 @@
       "id": "canal-sport-7-sk-pz1d",
       "name": "Canal+ Sport 7 SK",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40185,7 +40185,7 @@
       "id": "canal-sport-8-sk-lph4",
       "name": "Canal+ Sport 8 SK",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40203,7 +40203,7 @@
       "id": "canal-sport-sk-c3mv",
       "name": "Canal+ Sport SK",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40797,7 +40797,7 @@
       "id": "eurosport-1-polska-1080p--jlbf",
       "name": "Eurosport 1 Polska (1080p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/e/e7/Eurosport_1_2022.svg/revision/latest?cb=20220806090310",
+      "logo": "/icon-192.png",
       "url": "http://57.128.210.196:8080/264/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40905,7 +40905,7 @@
       "id": "eurosport-2-polska-1080p--axvs",
       "name": "Eurosport 2 Polska (1080p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/16/Eurosport_2_2022.svg/revision/latest?cb=20220417183127",
+      "logo": "/icon-192.png",
       "url": "http://57.128.210.196:8080/263/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40914,7 +40914,7 @@
       "id": "eurosport-3-polska-1080p--l77y",
       "name": "Eurosport 3 Polska (1080p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/da/Eurosport_3_2022.svg/revision/latest?cb=20220418054130",
+      "logo": "/icon-192.png",
       "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -40932,7 +40932,7 @@
       "id": "eurosport-4-polska-1080p--wm8u",
       "name": "Eurosport 4 Polska (1080p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ae/Eurosport_4_2022.svg/revision/latest?cb=20220418053934",
+      "logo": "/icon-192.png",
       "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41031,7 +41031,7 @@
       "id": "formula-2-antenaplay-576p-not-24-7--617p",
       "name": "Formula 2 AntenaPlay (576p) [Not 24/7]",
       "group": "Sports",
-      "logo": "https://assets.antenaplay.ro/2024/02/28/YW9VML2K4hpFUKMHme97.png",
+      "logo": "/icon-192.png",
       "url": "https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41571,7 +41571,7 @@
       "id": "nba-antenaplay-576p--3fit",
       "name": "NBA AntenaPlay (576p)",
       "group": "Sports",
-      "logo": "https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png",
+      "logo": "/icon-192.png",
       "url": "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41769,7 +41769,7 @@
       "id": "prima-ppv-3-576p--k341",
       "name": "Prima PPV 3 (576p)",
       "group": "Sports",
-      "logo": "https://www.primaplay.ro/uploads/thumb/publisher/99e3b9471f4939aaa6acc29c2df971dc.png",
+      "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41778,7 +41778,7 @@
       "id": "prima-sport-1-576p--5e7a",
       "name": "Prima Sport 1 (576p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905",
+      "logo": "/icon-192.png",
       "url": "http://91.235.165.117:8001/play/a07x/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41787,7 +41787,7 @@
       "id": "prima-sport-1-hd-4440",
       "name": "Prima Sport 1 HD",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905",
+      "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41814,7 +41814,7 @@
       "id": "prima-sport-3-576p--s2pj",
       "name": "Prima Sport 3 (576p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/9/9a/Prima_Sport_3_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205122802",
+      "logo": "/icon-192.png",
       "url": "http://91.235.165.117:8001/play/a07z/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41823,7 +41823,7 @@
       "id": "prima-sport-3-hd-duni",
       "name": "Prima Sport 3 HD",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/9/9a/Prima_Sport_3_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205122802",
+      "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk3%2Fusergenrx4t0l8sybkr-got.htm",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41859,7 +41859,7 @@
       "id": "prima-sport-czechia-f21q",
       "name": "Prima Sport Czechia",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/69/Prima_Sport_%28Czech_Republic%29.svg/revision/latest?cb=20260728085614",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41868,7 +41868,7 @@
       "id": "prima-sport-ppv-1-id2h",
       "name": "Prima Sport PPV 1",
       "group": "Sports",
-      "logo": "https://www.primaplay.ro/uploads/thumb/publisher/b05ce5d64523401d0fc3225c5b629019.png",
+      "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki1%2Fusergendx6kal0r2bsm-got.htm",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -41877,7 +41877,7 @@
       "id": "prima-sport-ppv-2-l93m",
       "name": "Prima Sport PPV 2",
       "group": "Sports",
-      "logo": "https://www.primaplay.ro/uploads/thumb/publisher/a8c4cd410038eab9d207fd2f15d4d1ce.png",
+      "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki2%2Fusergendxpk2s6utg0l-got.htm",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -42012,7 +42012,7 @@
       "id": "setanta-sports-3-1080p--416j",
       "name": "Setanta Sports 3 (1080p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013",
+      "logo": "/icon-192.png",
       "url": "http://85.117.61.84/setanta3/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -42192,7 +42192,7 @@
       "id": "sport-1-slovakia--de5h",
       "name": "Sport 1 (Slovakia)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7c/Sport1_CEE_%282020-present%29.svg",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -42237,7 +42237,7 @@
       "id": "sport-2-slovakia--mc8g",
       "name": "Sport 2 (Slovakia)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/f/ff/Sport_2_%282020-.n.v.%29.png",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -42291,7 +42291,7 @@
       "id": "sport-extra-576p--s3gk",
       "name": "Sport Extra (576p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755",
+      "logo": "/icon-192.png",
       "url": "http://91.235.165.117:8001/play/a087/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -42840,7 +42840,7 @@
       "id": "voyo-sport-1-1080p--sd72",
       "name": "Voyo Sport 1 (1080p)",
       "group": "Sports",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a3/VoyoSport1.svg",
+      "logo": "/icon-192.png",
       "url": "http://89.45.22.101:8011/play/1/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
@@ -43119,7 +43119,7 @@
       "id": "abdulmajeed-abdullah-1080p--6q58",
       "name": "Abdulmajeed Abdullah (1080p)",
       "group": "Music",
-      "logo": "https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png",
+      "logo": "/icon-192.png",
       "url": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -43344,7 +43344,7 @@
       "id": "balcan-music-tv-1080i--5kvt",
       "name": "Balcan Music TV (1080i)",
       "group": "Music",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d4/Balcan_Music_TV.svg/revision/latest?cb=20220815201215",
+      "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -44190,7 +44190,7 @@
       "id": "favorit-tv2-1080i--ah2t",
       "name": "Favorit TV2 (1080i)",
       "group": "Music",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a4/Favorit_TV_2_2026.png/revision/latest/scale-to-width-down/1000?cb=20260611201305",
+      "logo": "/icon-192.png",
       "url": "http://91.235.165.117:8002/play/a00o/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -44460,7 +44460,7 @@
       "id": "h-t-music-channel-romania-576i--m44y",
       "name": "H!t Music Channel (Romania) (576i)",
       "group": "Music",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/88/H%21T_Music_Channel_%282013%29.svg/revision/latest?cb=20210206133912",
+      "logo": "/icon-192.png",
       "url": "http://91.235.165.117:8001/play/a01e/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -45171,7 +45171,7 @@
       "id": "m6-music-1080p--zv0p",
       "name": "M6 Music (1080p)",
       "group": "Music",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630",
+      "logo": "/icon-192.png",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -45531,7 +45531,7 @@
       "id": "mohammed-abdo-1080p--c20b",
       "name": "Mohammed Abdo (1080p)",
       "group": "Music",
-      "logo": "https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png",
+      "logo": "/icon-192.png",
       "url": "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -46035,7 +46035,7 @@
       "id": "orizont-tv-576i--sglg",
       "name": "Orizont TV (576i)",
       "group": "Music",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8b/Orizont_TV.svg/revision/latest/scale-to-width-down/1000?cb=20241219232954",
+      "logo": "/icon-192.png",
       "url": "https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -46476,7 +46476,7 @@
       "id": "radio-chisinau-576p--vw2o",
       "name": "Radio Chisinau (576p)",
       "group": "Music",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/56/Radio_Chi%C8%99in%C4%83u.svg",
+      "logo": "/icon-192.png",
       "url": "https://radiochisinau.md/hls/RChisinau.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -46944,7 +46944,7 @@
       "id": "rashid-almajed-1080p--kf9e",
       "name": "Rashid AlMajed (1080p)",
       "group": "Music",
-      "logo": "https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp",
+      "logo": "/icon-192.png",
       "url": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -47466,7 +47466,7 @@
       "id": "tarab-1080p--20da",
       "name": "Tarab (1080p)",
       "group": "Music",
-      "logo": "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png",
+      "logo": "/icon-192.png",
       "url": "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -47610,7 +47610,7 @@
       "id": "tiktok-radio-brasil-1080p--hx01",
       "name": "TikTok Radio Brasil (1080p)",
       "group": "Music",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg",
+      "logo": "/icon-192.png",
       "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -47970,7 +47970,7 @@
       "id": "tv-as-romania--uf5b",
       "name": "TV AS (Romania)",
       "group": "Music",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631",
+      "logo": "/icon-192.png",
       "url": "https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -48627,7 +48627,7 @@
       "id": "acasa-gold-1080p--a7nl",
       "name": "Acasa Gold (1080p)",
       "group": "Entertainment",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/fb/Acasa_Gold_2022.svg/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
@@ -48636,7 +48636,7 @@
       "id": "acces-direct-576p--d6av",
       "name": "Acces Direct (576p)",
       "group": "Entertainment",
-      "logo": "https://assets.antenaplay.ro/2026/05/07/BBOXtLtkSKfKAK5pSBag.png",
+      "logo": "/icon-192.png",
       "url": "https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
@@ -48690,7 +48690,7 @@
       "id": "amarin-tv-576p--rwny",
       "name": "Amarin TV (576p)",
       "group": "Entertainment",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/f/ff/Amarin_TV_2015.svg/revision/latest/scale-to-width-down/512",
+      "logo": "/icon-192.png",
       "url": "https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
@@ -48825,7 +48825,7 @@
       "id": "antena-stars-hd-1080i--agsj",
       "name": "Antena Stars HD (1080i)",
       "group": "Entertainment",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7e/A_Stars_2022.png/revision/latest/scale-to-width-down/300",
+      "logo": "/icon-192.png",
       "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
@@ -50625,7 +50625,7 @@
       "id": "insula-non-stop-576i--huj0",
       "name": "Insula non stop (576i)",
       "group": "Entertainment",
-      "logo": "https://assets.antenaplay.ro/2026/08/20/DlZIyQ0kSAH3YYj30Ovi.png",
+      "logo": "/icon-192.png",
       "url": "https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
@@ -51516,7 +51516,7 @@
       "id": "mtv-india-396p--oopf",
       "name": "MTV (India) (396p)",
       "group": "Entertainment",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449",
+      "logo": "/icon-192.png",
       "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
@@ -51525,7 +51525,7 @@
       "id": "mtv-india-hd-396p--t8ep",
       "name": "MTV (India) HD (396p)",
       "group": "Entertainment",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d0/MTV_India_HD_2022_II.svg/revision/latest?cb=20220404071038",
+      "logo": "/icon-192.png",
       "url": "https://maamusic.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
