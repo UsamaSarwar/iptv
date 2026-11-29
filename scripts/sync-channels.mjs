@@ -10,6 +10,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { fixLogo } from "./logo-fixes.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const defaultChannelsPath = path.resolve(__dirname, "../src/data/default-channels.ts");
@@ -131,7 +132,7 @@ async function main() {
 
     if (normUrl) seenUrls.add(normUrl);
     if (normKey) seenNames.add(normKey);
-    allChannels.push(ch);
+    allChannels.push(ch.logo ? { ...ch, logo: fixLogo(ch.logo) } : ch);
   }
 
   console.log(`\nAggregated ${allChannels.length} unique channels. Probing stream availability...`);

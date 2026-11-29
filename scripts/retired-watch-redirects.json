@@ -1,0 +1,15 @@
+{
+  "$comment": "Retired /watch/{slug}/ URLs (404 in Ahrefs). Source of truth for public/_redirects, public/watch/* fallback stubs and Cloudflare Bulk Redirects. Regenerate with: node scripts/generate-redirects.mjs",
+  "redirects": {
+    "weathernationussd-ad40": "/watch/weathernation-1080p--ichx/",
+    "foxweatherussd-jttd": "/watch/fox-weather-720p--vps9/",
+    "foxweatheruswfld-y2b6": "/watch/fox-weather-720p--vps9/",
+    "foxweatheruswofl-fur7": "/watch/fox-weather-720p--vps9/",
+    "foxweatherusktvu-zb41": "/watch/fox-weather-720p--vps9/",
+    "theweatherchannelussd-av85": "/watch/the-weather-channel-1080p--swgp/",
+    "speedvisionussd-bw8p": "/",
+    "carstvussd-xmru": "/",
+    "popularscienceussd-ylig": "/",
+    "fierroafondotvussd-15ll": "/"
+  }
+}
