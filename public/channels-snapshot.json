@@ -214,7 +214,7 @@
       "name": "NASA TV HD",
       "group": "Documentary & Science",
       "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg",
+      "logo": "/logos/nasa.svg",
       "quality": "HD",
       "country": "United States",
       "language": "English",
@@ -36711,7 +36711,7 @@
       "id": "goldmines-bollywood-576p--61gx",
       "name": "Goldmines Bollywood (576p)",
       "group": "Movies",
-      "logo": "https://i.imgur.com/6mNQ9mM.png",
+      "logo": "/icon-192.png",
       "url": "http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
@@ -45369,7 +45369,7 @@
       "id": "megogo-music-bklw",
       "name": "Megogo Music",
       "group": "Music",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/04/MEGOGO_Music_%28%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%29.png",
+      "logo": "/icon-192.png",
       "url": "https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
@@ -46368,7 +46368,7 @@
       "id": "punjabi-beats-hd-576p--0m90",
       "name": "Punjabi Beats HD (576p)",
       "group": "Music",
-      "logo": "https://i.imgur.com/1Za9gNQ.jpg",
+      "logo": "/icon-192.png",
       "url": "https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."

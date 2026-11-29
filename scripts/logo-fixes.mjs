@@ -10,6 +10,8 @@ const SELF_HOSTED = [
   [/WeatherNation_Logo\.svg\//, "/logos/weathernation.png"],
   [/A%26E_Network_logo\.svg\//, "/logos/ae-network.png"],
   [/CTV_Life_Channel_2019\.svg\//, "/logos/ctv-life.png"],
+  // Wikimedia SVG often times out / mis-typed for Ahrefs crawler
+  [/\/NASA_logo\.svg$/, "/logos/nasa.svg"],
 ];
 
 // Known-dead remote files (deleted from Wikimedia / removed from CDN)
@@ -21,6 +23,10 @@ const DEAD = [
   /KMCT_Monroe%27s_Christian_Television_logo\.png/,
   // Wikimedia Sky Cinema logos (404 for Ahrefs / crawlers)
   /Sky_Cinema_(Action|Collection|Family|Suspense|Uno|Due)_-_Logo_2021\.svg/,
+  // Oversized logos Ahrefs flags as "image file size too large"
+  /i\.imgur\.com\/6mNQ9mM\.png/,
+  /i\.imgur\.com\/1Za9gNQ\.jpg/,
+  /MEGOGO_Music_/,
 ];
 
 // Hosts that consistently return 4xx/5xx or HTML instead of images

@@ -7,7 +7,7 @@ export const DEFAULT_CHANNELS: IPTVChannel[] = [
     name: "NASA TV HD",
     group: "Documentary & Science",
     url: "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg",
+    logo: "/logos/nasa.svg",
     quality: "HD",
     country: "United States",
     language: "English",
