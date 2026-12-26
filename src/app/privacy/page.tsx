@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Learn about our privacy practices, local storage data usage, zero-tracking commitments, and IP geolocation handling.",
   alternates: {
-    canonical: "https://iptv.usama.dev/privacy",
+    canonical: "https://iptv.usama.dev/privacy/",
   },
 };
 

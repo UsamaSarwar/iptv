@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  actions: write # start the deploy below
 
 jobs:
   sync-streams:
@@ -32,6 +33,8 @@ jobs:
         run: npm run sync
 
       - name: Commit and Push Snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
@@ -40,6 +43,8 @@ jobs:
             git add public/channels-snapshot.json
             git commit -m "chore(sync): update channels snapshot [skip ci]"
             git push
+            # Pushes made by a workflow do not start other workflows, so publish the new snapshot here
+            gh workflow run deploy.yml --ref main
             echo "Successfully updated and pushed new channels-snapshot.json"
           else
             echo "No changes detected in channels-snapshot.json"

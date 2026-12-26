@@ -52,3 +52,12 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # After the deploy, so search engines find the pages online. Skipped for the twice-daily channel sync.
+  indexnow:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    needs: deploy
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/submit-indexnow.mjs

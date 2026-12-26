@@ -10,6 +10,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { assignIds } from "./channel-ids.mjs";
 import { fixLogo } from "./logo-fixes.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -76,9 +77,7 @@ function parseM3USimple(m3uText) {
         language: langMatch ? langMatch[1] : undefined,
       };
     } else if (!trimmed.startsWith("#") && current.name && trimmed.startsWith("http")) {
-      const id = `${current.name.toLowerCase().replace(/[^\w-]+/g, "-")}-${Math.random().toString(36).substring(2, 6)}`;
       channels.push({
-        id,
         name: current.name,
         group: current.group || "Popular",
         logo: current.logo,
@@ -121,7 +120,7 @@ async function main() {
   // Deduplicate
   const seenUrls = new Set();
   const seenNames = new Set();
-  const allChannels = [];
+  const uniqueChannels = [];
 
   for (const ch of rawList) {
     const normUrl = (ch.url || "").trim().replace(/\/+$/, "").toLowerCase();
@@ -132,8 +131,10 @@ async function main() {
 
     if (normUrl) seenUrls.add(normUrl);
     if (normKey) seenNames.add(normKey);
-    allChannels.push(ch.logo ? { ...ch, logo: fixLogo(ch.logo) } : ch);
+    uniqueChannels.push(ch.logo ? { ...ch, logo: fixLogo(ch.logo) } : ch);
   }
+
+  const allChannels = assignIds(uniqueChannels);
 
   console.log(`\nAggregated ${allChannels.length} unique channels. Probing stream availability...`);
 

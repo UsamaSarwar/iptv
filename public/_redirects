@@ -2,18 +2,18 @@
 # Cloudflare Pages format. GitHub Pages ignores this file (see public/watch/* stubs
 # and scripts/cloudflare-bulk-redirects.csv for the Cloudflare zone rules).
 
-/watch/weathernationussd-ad40  /watch/weathernation-1080p--ichx/  301
-/watch/weathernationussd-ad40/  /watch/weathernation-1080p--ichx/  301
-/watch/foxweatherussd-jttd  /watch/fox-weather-720p--vps9/  301
-/watch/foxweatherussd-jttd/  /watch/fox-weather-720p--vps9/  301
-/watch/foxweatheruswfld-y2b6  /watch/fox-weather-720p--vps9/  301
-/watch/foxweatheruswfld-y2b6/  /watch/fox-weather-720p--vps9/  301
-/watch/foxweatheruswofl-fur7  /watch/fox-weather-720p--vps9/  301
-/watch/foxweatheruswofl-fur7/  /watch/fox-weather-720p--vps9/  301
-/watch/foxweatherusktvu-zb41  /watch/fox-weather-720p--vps9/  301
-/watch/foxweatherusktvu-zb41/  /watch/fox-weather-720p--vps9/  301
-/watch/theweatherchannelussd-av85  /watch/the-weather-channel-1080p--swgp/  301
-/watch/theweatherchannelussd-av85/  /watch/the-weather-channel-1080p--swgp/  301
+/watch/weathernationussd-ad40  /watch/weathernation/  301
+/watch/weathernationussd-ad40/  /watch/weathernation/  301
+/watch/foxweatherussd-jttd  /watch/fox-weather/  301
+/watch/foxweatherussd-jttd/  /watch/fox-weather/  301
+/watch/foxweatheruswfld-y2b6  /watch/fox-weather/  301
+/watch/foxweatheruswfld-y2b6/  /watch/fox-weather/  301
+/watch/foxweatheruswofl-fur7  /watch/fox-weather/  301
+/watch/foxweatheruswofl-fur7/  /watch/fox-weather/  301
+/watch/foxweatherusktvu-zb41  /watch/fox-weather/  301
+/watch/foxweatherusktvu-zb41/  /watch/fox-weather/  301
+/watch/theweatherchannelussd-av85  /watch/the-weather-channel/  301
+/watch/theweatherchannelussd-av85/  /watch/the-weather-channel/  301
 /watch/speedvisionussd-bw8p  /  301
 /watch/speedvisionussd-bw8p/  /  301
 /watch/carstvussd-xmru  /  301

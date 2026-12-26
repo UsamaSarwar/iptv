@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Review our Terms of Use, open-source IPTV provider disclosures, stream indexing policy, and copyright compliance guidelines.",
   alternates: {
-    canonical: "https://iptv.usama.dev/terms",
+    canonical: "https://iptv.usama.dev/terms/",
   },
 };
 

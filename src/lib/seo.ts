@@ -1,5 +1,7 @@
 import { Metadata } from "next";
 import { DEFAULT_CHANNELS } from "@/data/default-channels";
+import { POPULAR_CHANNEL_IDS } from "@/data/popular-channels";
+import { cleanChannelNameAndExtractQuality } from "@/lib/m3u-parser";
 import { IPTVChannel } from "@/types/iptv";
 
 const BASE_URL = "https://iptv.usama.dev";
@@ -71,29 +73,33 @@ export function getChannelBySlug(slug: string, allChannels: IPTVChannel[] = DEFA
 }
 
 function buildChannelDescription(channel: IPTVChannel): string {
-  const custom = channel.description?.trim();
+  const { cleanName, quality: nameQuality } = cleanChannelNameAndExtractQuality(channel.name, channel.quality);
+  // "Live broadcast on News network." is what the sync writes for every channel, so it says nothing
+  const custom = channel.description?.startsWith("Live broadcast on") ? undefined : channel.description?.trim();
   if (custom && custom.length >= 120) return custom.slice(0, 159);
-  const group = channel.group || "live TV";
-  const quality = channel.quality ? ` in ${channel.quality}` : " in HD";
+  const group = channel.group?.split(";")[0] || "Live TV";
+  const quality = ` in ${nameQuality.replace(/P$/, "p")}`;
   const country = channel.country ? ` from ${channel.country}` : "";
   const language = channel.language ? ` (${channel.language})` : "";
   const base =
     custom ||
-    `Watch ${channel.name} live${quality} on IPTV.usama.dev. Stream free ${group} television online${country}${language}.`;
+    `Watch ${cleanName} live${quality}, free in your browser. ${group} channel${country}${language} on IPTV by Usama Sarwar.`;
   if (base.length >= 120) return base.slice(0, 159);
-  const pad = ` Available 24/7 on any device with no signup required.`;
+  const pad = ` Works on phone, tablet, computer and TV, with no sign-up.`;
   return (base + pad).slice(0, 159);
 }
 
 export function generateChannelMetadata(channel: IPTVChannel): Metadata {
-  const title = `Watch ${channel.name} Live Online - IPTV`;
+  const name = cleanChannelNameAndExtractQuality(channel.name).cleanName;
+  const title = `Watch ${name} Live Online - IPTV`;
   const description = buildChannelDescription(channel);
   const channelUrl = `${BASE_URL}/watch/${getChannelSlug(channel)}/`;
   const ogImage = channel.backdrop || `${BASE_URL}/og-image.png`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
+    ...(POPULAR_CHANNEL_IDS.has(getChannelSlug(channel)) ? {} : { robots: { index: false, follow: true } }),
     alternates: {
       canonical: channelUrl,
     },

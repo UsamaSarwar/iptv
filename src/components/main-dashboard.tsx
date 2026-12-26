@@ -20,9 +20,11 @@ import React, { useMemo } from "react";
 interface MainDashboardProps {
   isHomePage?: boolean;
   initialChannel?: IPTVChannel;
+  /** Plain links in the footer, so search engines can reach these pages from the home page. */
+  popularChannels?: { slug: string; name: string }[];
 }
 
-export function MainDashboard({ isHomePage = false, initialChannel }: MainDashboardProps) {
+export function MainDashboard({ isHomePage = false, initialChannel, popularChannels }: MainDashboardProps) {
   const {
     channels,
     activeChannel: contextActiveChannel,
@@ -368,6 +370,21 @@ export function MainDashboard({ isHomePage = false, initialChannel }: MainDashbo
               </a>
             </div>
           </div>
+
+          {popularChannels && (
+            <nav aria-label="Popular channels" className="space-y-3">
+              <h2 className="text-xs font-bold text-white uppercase tracking-wider">Popular Channels</h2>
+              <ul className="flex flex-wrap gap-x-4 gap-y-2 text-zinc-400">
+                {popularChannels.map((channel) => (
+                  <li key={channel.slug}>
+                    <Link href={`/watch/${channel.slug}/`} prefetch={false} className="hover:text-white transition-colors">
+                      {channel.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
 
           {/* Links Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 pt-2">
