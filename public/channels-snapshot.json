@@ -1,212 +1,212 @@
 {
   "version": 1,
-  "lastUpdated": 1798394097508,
-  "totalChannels": 5946,
-  "verifiedLiveCount": 157,
-  "offlineCount": 43,
+  "lastUpdated": 1798436085796,
+  "totalChannels": 5713,
+  "verifiedLiveCount": 153,
+  "offlineCount": 47,
   "verifiedLiveChannelIds": [
+    "abc-news-live",
     "redbull-tv",
-    "world-poker-tour",
     "abn-urdu-pk",
     "al-jazeera-en",
-    "wild-earth",
-    "abc-news-live",
-    "00s-replay-movies",
     "discover-pakistan",
+    "wild-earth",
+    "world-poker-tour",
+    "00s-replay-movies",
+    "90s-throwback-movies",
     "50-cent-action",
     "3catinfo",
-    "90s-throwback-movies",
     "dunya-news-pk",
     "4tv-news",
-    "6-tv-telugu",
     "7-info",
+    "6-tv-telugu",
+    "99tv",
     "10-tv",
-    "24-horas-chile",
+    "100-news",
     "24-tv",
     "24-horas-spain",
+    "247-canal-de-noticias",
     "24-horas-catalunya",
     "13-siam-thai",
-    "247-canal-de-noticias",
-    "24-news-hd",
-    "24-kanal",
     "92-news-hd",
-    "100-news",
-    "99tv",
-    "30a-lionel-nation",
-    "30a-loomered-tv",
     "30a-georgia-hollywood-review",
-    "aaj-ki-khabar",
+    "30a-lionel-nation",
+    "24-news-hd",
+    "24-horas-chile",
+    "24-kanal",
+    "30a-loomered-tv",
     "365-news",
-    "360",
     "24",
+    "360",
     "a-news",
-    "abc-news-live-3",
-    "abc-news-live-1",
-    "abc-news-live-4",
-    "aaj-tak-hd",
-    "abante-news-tv",
-    "abc-news-india",
     "a2-cnn",
+    "a24-paraguay",
+    "abc-news-live-1",
     "abc-news-live-2",
-    "abc-news-australia",
-    "a-para",
+    "abc-news-live-3",
+    "abante-news-tv",
+    "abc-news-live-4",
     "a-haber",
+    "abc-news-australia",
+    "abc-news-india",
+    "a-para",
+    "aaj-tak-hd",
     "360-news",
-    "abp-ganga",
-    "abp-asmita",
-    "abp-ananda",
-    "abn-andhra-jyoti",
+    "aaj-ki-khabar",
     "abc-news-live-6",
-    "abc-news-live-10",
-    "abc-news-live-9",
     "abc-news-live-5",
     "abc-news-live-8",
-    "acn-tv",
     "abc-news-live-7",
-    "abc-news-live-720p",
-    "actualidad-360",
+    "abc-news-live-10",
+    "abc-news-live-9",
     "abp-majha",
-    "abp-news",
+    "acn-tv",
+    "abc-news-live-720p",
     "abc-tv-paraguay",
+    "abp-ganga",
+    "abp-ananda",
+    "abn-news",
+    "abp-asmita",
+    "abn-andhra-jyoti",
     "abp-sanjha",
+    "abp-news",
+    "actualidad-360",
     "afghanistan-international",
-    "africa-24-english",
     "africanews-french",
     "africanews-english",
-    "al-arabiya-english",
-    "adn-tv",
-    "adn-40",
     "afrik-info-tv",
+    "africa-24-english",
+    "al-arabiya-english",
     "al-alam-al-yawm",
-    "aj-net-news",
     "al24-news",
+    "adn-40",
+    "adn-tv",
     "akd-calcutta-news",
     "akhon-kolkata",
     "africa-24",
     "africa-24-sport",
     "al-arabiya-programs",
     "al-araby-tv-2",
-    "al-hadath",
-    "al-jazeera-2",
     "al-araby-tv",
-    "al-mayadeen-tv",
-    "al-jazeera-mubasher-broadcast-2",
+    "al-hadath",
     "al-jazeera",
-    "al-mashhad",
-    "al-jazeera-mubasher",
+    "al-jazeera-2",
     "al-iraqia-news",
+    "al-jazeera-mubasher",
     "al-jazeera-mubasher-24",
+    "al-jazeera-mubasher-broadcast-2",
+    "al-mayadeen-tv",
     "al-masar-tv",
-    "al-masirah-mubacher",
-    "al-ghad-tv",
+    "al-mashhad",
     "al-najah-news",
-    "alarabiya",
+    "al-ghad-tv",
+    "al-sharqiya-news",
     "almahriah-tv",
+    "alarabiya",
     "alikhbaria-syria",
     "al-yaum-tv",
-    "al-manar",
-    "al-sharqiya-news",
     "alalam-news-channel-syria",
+    "al-manar",
     "aleph-news",
-    "americas-voice",
-    "alghadeer-tv",
-    "alert-tv",
-    "alwifak-news-tv",
     "alhaqeqa-aldawlia",
-    "altaghier-tv",
-    "americas-voice-news",
-    "alzarga-tv",
-    "almeria-24h-tv",
+    "alert-tv",
+    "alghadeer-tv",
     "amx-noticias",
+    "altaghier-tv",
+    "alwifak-news-tv",
+    "alzarga-tv",
     "amu-tv",
-    "apn",
-    "antena-3-cnn-hd",
-    "argus-news",
-    "antena-3-cnn",
-    "antik-info-tv",
-    "antena-3-suceava",
+    "anb-news",
+    "almeria-24h-tv",
     "ananda-barta",
+    "antena-3-cnn-hd",
+    "antena-3-cnn",
     "anjali-tv",
+    "apn",
+    "argus-news",
+    "antena-3-suceava",
     "antena-3-constanta",
     "aratu-on",
+    "antik-info-tv",
     "anshun-comprehensive-news-channel",
-    "arirang-tv-korea",
-    "anb-news",
-    "arirang-tv",
-    "asian-news",
-    "atv",
     "arirang-tv-un",
-    "asianet-news",
+    "arirang-tv",
     "asharq-news",
+    "arirang-tv-korea",
+    "army-tv",
+    "as-tv-turkiye",
+    "asian-news",
+    "asianet-news",
     "asharq-radio",
+    "atv",
     "asianet-suvarna-news",
     "astra-tv",
-    "bakutv",
-    "atacama-noticias",
     "atlantico-television",
     "assam-talks",
-    "b1-hd",
-    "balafon-tv",
-    "as-tv-turkiye",
     "astrahan-24",
+    "atacama-noticias",
+    "balafon-tv",
+    "b1-hd",
+    "bansal-news",
     "awaaz-india-tv",
-    "army-tv",
+    "bangla-jago",
     "bbc-news-north-america",
     "bbc-news-south-asia",
-    "bansal-news",
-    "bbc-news-uk-hd",
     "bbc-news-europe",
-    "baraka-television",
-    "bangla-jago",
+    "bbc-news-uk-hd",
     "belarus-24",
-    "bfm2",
+    "benin-web-tv",
     "belarus-24-hd",
-    "benin-web-tv"
+    "bfm2"
   ],
   "offlineChannelIds": [
+    "nasa-tv-hd",
+    "3cat-exclusiu-2",
     "3cat-exclusiu-1",
     "3cat-exclusiu-3",
-    "3cat-exclusiu-2",
-    "nasa-tv-hd",
     "4dmas-noticias-tv",
     "24-horas-canarias",
     "7-news",
     "101tv-malaga",
     "24-news",
     "9-plus-news",
-    "aaj-tak",
     "a24",
-    "a24-paraguay",
-    "acustik-tv",
+    "aaj-tak",
     "acento-tv",
-    "abn-news",
+    "acustik-tv",
     "afrique-media",
     "afrique54-tv",
+    "aj-net-news",
     "aik-news-sd",
     "adnkronos",
     "agromais",
     "al-ekhbariya",
-    "al-mamlaka-tv",
-    "al-masirah",
     "al-janoub-tv",
-    "al-qahera-news",
-    "al-safwa",
+    "al-masirah",
+    "al-masirah-mubacher",
+    "anewz-tv",
     "ala-too-24",
     "anwar-tv2",
-    "anewz-tv",
     "arb-24",
     "apostrophe-tv",
-    "aznews-tv",
     "ary-news",
-    "bdn-badalona",
+    "bakutv",
+    "aznews-tv",
+    "bandnews",
     "bbc-arabic",
+    "baraka-television",
+    "bbc-persian",
+    "bdn-badalona",
     "bbc-news-africa",
     "berita-rtm",
-    "bandnews",
-    "bbc-persian",
-    "bek-news",
     "beritasatu",
-    "bfm-business"
+    "bek-news",
+    "bfm-cote-dazur",
+    "bfm-grand-lille",
+    "bfm-dici-alpes-du-sud",
+    "bfm-grand-littoral",
+    "bfm-business",
+    "bfm-dici-haute-provence"
   ],
   "channels": [
     {
@@ -1275,15 +1275,6 @@
       "description": "Live broadcast on News network."
     },
     {
-      "id": "al-mamlaka-tv",
-      "name": "Al Mamlaka TV (1080p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/UeTseMV.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
       "id": "al-masar-tv",
       "name": "Al Masar TV (576p)",
       "group": "News",
@@ -1336,24 +1327,6 @@
       "url": "https://streaming.najah.edu:8443/hls/AlNajah.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
-    },
-    {
-      "id": "al-qahera-news",
-      "name": "Al Qahera News (1080p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/37t7yfO.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
-      "id": "al-safwa",
-      "name": "Al Safwa (540p)",
-      "group": "Culture;News",
-      "logo": "https://i.imgur.com/bMk4O5E.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Culture;News network."
     },
     {
       "id": "al-sharqiya-news",
@@ -1496,24 +1469,6 @@
       "group": "News",
       "logo": "https://i.imgur.com/aMxID9Q.png",
       "url": "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
-      "id": "americas-voice",
-      "name": "America's Voice (720p)",
-      "group": "News",
-      "logo": "",
-      "url": "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
-      "id": "americas-voice-news",
-      "name": "America's Voice News (720p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/C4w0eYC.png",
-      "url": "https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
     },
@@ -2499,8 +2454,8 @@
       "description": "Live broadcast on Culture;News network."
     },
     {
-      "id": "cbc-azerbaijan",
-      "name": "CBC (Azerbaijan) [Geo-blocked]",
+      "id": "cbc",
+      "name": "CBC [Geo-blocked]",
       "group": "News",
       "logo": "https://i.imgur.com/wVT0dwO.png",
       "url": "http://185.118.50.218/cbc/video.m3u8",
@@ -3093,6 +3048,15 @@
       "description": "Live broadcast on News network."
     },
     {
+      "id": "cnn-headlines-new-zealand",
+      "name": "CNN Headlines New Zealand (576p) [Geo-blocked]",
+      "group": "News",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
+      "url": "https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8",
+      "quality": "HD",
+      "description": "Live broadcast on News network."
+    },
+    {
       "id": "cnn-indonesia",
       "name": "CNN Indonesia",
       "group": "News",
@@ -3116,15 +3080,6 @@
       "group": "News",
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
       "url": "http://168.228.44.241:9997/play/a073/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
-      "id": "cnn-international-mena",
-      "name": "CNN International MENA (1080p)",
-      "group": "News",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
     },
@@ -3331,7 +3286,7 @@
       "name": "Dabanga TV (1080p)",
       "group": "Education;News",
       "logo": "https://i.imgur.com/BH1N6TA.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8",
+      "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Education;News network."
     },
@@ -3633,15 +3588,6 @@
       "description": "Live broadcast on News network."
     },
     {
-      "id": "echorouk-news",
-      "name": "Echorouk News (1080p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/TNtjYcw.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
       "id": "ecotel-tv",
       "name": "Ecotel TV (720p)",
       "group": "News",
@@ -3737,15 +3683,6 @@
       "group": "News",
       "logo": "https://tv.elyssatv.com/logo.png",
       "url": "https://tv.elyssatv.com/live/master.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
-      "id": "ennahar-tv",
-      "name": "Ennahar TV (1080p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/C0TCA1s.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
     },
@@ -4016,24 +3953,6 @@
       "group": "News",
       "logo": "https://i.imgur.com/ai0BIci.png",
       "url": "https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
-      "id": "extra-live",
-      "name": "Extra Live (1080p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/Cv2O0Cj.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
-      "id": "extra-news",
-      "name": "Extra News (1080p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/9HREF7o.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
     },
@@ -4646,6 +4565,15 @@
       "group": "News",
       "logo": "/icon-192.png",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy78",
+      "quality": "HD",
+      "description": "Live broadcast on News network."
+    },
+    {
+      "id": "hoy-infotainment",
+      "name": "HOY Infotainment (1080p) [Geo-blocked]",
+      "group": "News",
+      "logo": "https://i.imgur.com/LNokYLQ.png",
+      "url": "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
     },
@@ -5311,7 +5239,7 @@
       "name": "KTV 2 (1080p)",
       "group": "Culture;News",
       "logo": "https://i.imgur.com/hB57mNh.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8",
+      "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Culture;News network."
     },
@@ -5618,15 +5546,6 @@
       "group": "News",
       "logo": "https://i.imgur.com/gYoaqju.png",
       "url": "https://stream-live.lrt.lt/radijas/master.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
-      "id": "lualua-tv",
-      "name": "LuaLua TV (1080p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/Xoeeogw.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
     },
@@ -6238,7 +6157,7 @@
       "name": "NDTV India (1080p)",
       "group": "News",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png",
-      "url": "http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8",
+      "url": "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
     },
@@ -6405,8 +6324,8 @@
       "description": "Live broadcast on News network."
     },
     {
-      "id": "news12-conneticut",
-      "name": "News12 Conneticut (1080p) [Geo-blocked]",
+      "id": "news12-connecticut-1080p-geo-blocked",
+      "name": "News12 Connecticut (1080p) [Geo-blocked]",
       "group": "News",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
       "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https",
@@ -7927,10 +7846,10 @@
     },
     {
       "id": "rai-news-24",
-      "name": "Rai News 24 (1080p)",
+      "name": "Rai News 24 (720p)",
       "group": "News",
       "logo": "https://i.imgur.com/n2u57y3.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8",
+      "url": "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
     },
@@ -8763,15 +8682,6 @@
       "description": "Live broadcast on News network."
     },
     {
-      "id": "syrian-news-channel",
-      "name": "Syrian News Channel (1080p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/G17eCq6.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
       "id": "t13-en-vivo",
       "name": "T13 En Vivo (1080p)",
       "group": "News",
@@ -8815,15 +8725,6 @@
       "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
-    },
-    {
-      "id": "tele-maroc",
-      "name": "Tele Maroc (1080p)",
-      "group": "Culture;Entertainment;News",
-      "logo": "https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Culture;Entertainment;News network."
     },
     {
       "id": "telecanal",
@@ -9218,15 +9119,6 @@
       "group": "News",
       "logo": "https://i.imgur.com/XuSeHBt.png",
       "url": "https://redirector.dps.live/hls/turno/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on News network."
-    },
-    {
-      "id": "tv3-algeria",
-      "name": "TV3 (Algeria) (1080p)",
-      "group": "News",
-      "logo": "https://i.imgur.com/EQTGCbm.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on News network."
     },
@@ -10104,15 +9996,6 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "4kids-tv",
-      "name": "4Kids TV (1080p)",
-      "group": "Kids",
-      "logo": "https://i.imgur.com/507piHp.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
-    },
-    {
       "id": "5-cops",
       "name": "5 Cops",
       "group": "Series",
@@ -10408,15 +10291,6 @@
       "url": "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
-    },
-    {
-      "id": "ae",
-      "name": "A&E (1080p)",
-      "group": "Entertainment",
-      "logo": "/logos/ae-network.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
     },
     {
       "id": "abc",
@@ -11455,10 +11329,10 @@
     },
     {
       "id": "american-heroes-channel",
-      "name": "American Heroes Channel (1080p)",
+      "name": "American Heroes Channel (720p)",
       "group": "Documentary",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8",
+      "url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Documentary network."
     },
@@ -11648,15 +11522,6 @@
       "group": "Documentary",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
       "url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Documentary network."
-    },
-    {
-      "id": "animal-planet-europe",
-      "name": "Animal Planet Europe (540p)",
-      "group": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Documentary network."
     },
@@ -12120,15 +11985,6 @@
       "description": "Live broadcast on Comedy network."
     },
     {
-      "id": "axn-spain",
-      "name": "AXN (Spain) (720p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "axn-black-united-states-czech-republic",
       "name": "AXN Black (United States) Czech Republic",
       "group": "Movies",
@@ -12237,24 +12093,6 @@
       "description": "Live broadcast on Kids network."
     },
     {
-      "id": "babytv-mena",
-      "name": "BabyTV MENA (720p)",
-      "group": "Kids",
-      "logo": "https://i.imgur.com/4BDJ5FT.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
-    },
-    {
-      "id": "babytv-netherlands",
-      "name": "BabyTV Netherlands (480p)",
-      "group": "Kids",
-      "logo": "https://i.imgur.com/4BDJ5FT.png",
-      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
-    },
-    {
       "id": "backstage",
       "name": "Backstage (1080p)",
       "group": "Documentary",
@@ -12265,10 +12103,10 @@
     },
     {
       "id": "bahrain-international",
-      "name": "Bahrain International (1080p)",
+      "name": "Bahrain International (720p) [Not 24/7]",
       "group": "General",
       "logo": "https://i.imgur.com/t6Lmntr.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",
+      "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
     },
@@ -12381,15 +12219,6 @@
       "description": "Live broadcast on Series network."
     },
     {
-      "id": "bbc-earth-middle-east",
-      "name": "BBC Earth Middle East (720p)",
-      "group": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Documentary network."
-    },
-    {
       "id": "bbc-earth-romania",
       "name": "BBC Earth Romania (576i)",
       "group": "Documentary",
@@ -12436,10 +12265,10 @@
     },
     {
       "id": "bbc-four",
-      "name": "BBC Four (720p) [Not 24/7]",
+      "name": "BBC Four (1080p)",
       "group": "Culture;Documentary",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8",
+      "url": "http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Culture;Documentary network."
     },
@@ -12877,19 +12706,19 @@
     },
     {
       "id": "bbc-three",
-      "name": "BBC Three (720p) [Geo-blocked]",
+      "name": "BBC Three (1080p)",
       "group": "General",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BBC_Three_2022.svg/960px-BBC_Three_2022.svg.png",
-      "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd",
+      "url": "http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
     },
     {
       "id": "bbc-two-hd",
-      "name": "BBC Two HD (720p)",
+      "name": "BBC Two HD (1080p)",
       "group": "General",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png",
-      "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8",
+      "url": "http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
     },
@@ -13020,29 +12849,11 @@
       "description": "Live broadcast on Classic;Series network."
     },
     {
-      "id": "bein-sports-english-1",
-      "name": "beIN Sports English 1 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/uqVwDrB.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "bein-sports-english-2",
       "name": "beIN Sports English 2",
       "group": "Sports",
       "logo": "https://i.imgur.com/dWNbCyx.png",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-usa",
-      "name": "beIN Sports USA (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -13182,8 +12993,8 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "bet-sweden",
-      "name": "BET (Sweden)",
+      "id": "bet",
+      "name": "BET",
       "group": "Series",
       "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8",
@@ -13191,8 +13002,8 @@
       "description": "Live broadcast on Series network."
     },
     {
-      "id": "bet-sweden-dk",
-      "name": "BET (Sweden) DK",
+      "id": "bet-dk",
+      "name": "BET DK",
       "group": "Series",
       "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-61c1939b8929e40007ff6382.m3u8",
@@ -13200,22 +13011,13 @@
       "description": "Live broadcast on Series network."
     },
     {
-      "id": "bet-sweden-no",
-      "name": "BET (Sweden) NO",
+      "id": "bet-no",
+      "name": "BET NO",
       "group": "Series",
       "logo": "https://images.pluto.tv/channels/61c1939b8929e40007ff6382/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-61dd5bf8db0b8e00080804ff.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Series network."
-    },
-    {
-      "id": "bet-united-states",
-      "name": "BET (United States) (720p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/copIbc9.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
     },
     {
       "id": "bet-cinema",
@@ -13381,10 +13183,10 @@
     },
     {
       "id": "big-ten-network",
-      "name": "Big Ten Network (1080p)",
+      "name": "Big Ten Network (720p)",
       "group": "Sports",
       "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8",
+      "url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -13459,15 +13261,6 @@
       "url": "https://932y483pdjv8-hls-live.5centscdn.com/blesstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Religious network."
-    },
-    {
-      "id": "blippi-friends",
-      "name": "Blippi & Friends (720p)",
-      "group": "Kids",
-      "logo": "https://i.imgur.com/ovzTfEm.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
     },
     {
       "id": "bloomberg-originals",
@@ -13756,15 +13549,6 @@
       "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
-    },
-    {
-      "id": "bravo-canada",
-      "name": "Bravo (Canada) (1080p)",
-      "group": "Entertainment;Lifestyle",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment;Lifestyle network."
     },
     {
       "id": "bravo-new-zealand",
@@ -14299,10 +14083,10 @@
     },
     {
       "id": "cartoon-network-united-states",
-      "name": "Cartoon Network (United States) (1080p)",
+      "name": "Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]",
       "group": "Animation;Kids",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Animation;Kids network."
     },
@@ -14334,24 +14118,6 @@
       "description": "Live broadcast on Animation;Kids network."
     },
     {
-      "id": "cartoon-network-cee-france",
-      "name": "Cartoon Network CEE France (720p)",
-      "group": "Animation;Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Animation;Kids network."
-    },
-    {
-      "id": "cartoon-network-mena",
-      "name": "Cartoon Network MENA (720p)",
-      "group": "Animation;Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Animation;Kids network."
-    },
-    {
       "id": "cartoonito-united-kingdom",
       "name": "Cartoonito (United Kingdom) (576p)",
       "group": "Animation;Kids",
@@ -14366,15 +14132,6 @@
       "group": "Animation;Kids",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
       "url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Animation;Kids network."
-    },
-    {
-      "id": "cartoonito-mena",
-      "name": "Cartoonito MENA (720p)",
-      "group": "Animation;Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Animation;Kids network."
     },
@@ -14829,15 +14586,6 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "cbs-sports-network-usa-hd",
-      "name": "CBS Sports Network USA HD (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/A8CnA8g.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "cc-tv",
       "name": "CC-TV (720p)",
       "group": "Undefined",
@@ -15248,15 +14996,6 @@
       "group": "Movies",
       "logo": "https://i.imgur.com/bZWoDTg.png",
       "url": "http://186.148.196.82:8001/play/a0a4",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "cinema-one-global",
-      "name": "Cinema One Global (720p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/zN8mfDR.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -15676,10 +15415,10 @@
     },
     {
       "id": "cmt",
-      "name": "CMT (1080p)",
+      "name": "CMT (720p)",
       "group": "Music",
       "logo": "https://i.imgur.com/S7DOpdY.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8",
+      "url": "http://23.237.104.106:8080/USA_CMT/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
     },
@@ -15756,15 +15495,6 @@
       "description": "Live broadcast on Business network."
     },
     {
-      "id": "cnbc-world",
-      "name": "CNBC World (480p)",
-      "group": "Business",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CNBC_World_2025.svg/960px-CNBC_World_2025.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cnbc_world/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Business network."
-    },
-    {
       "id": "cold-case-files",
       "name": "Cold Case Files (1080p) [Geo-blocked]",
       "group": "Series",
@@ -15781,15 +15511,6 @@
       "url": "https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Legislative network."
-    },
-    {
-      "id": "comedy-central-poland",
-      "name": "Comedy Central (Poland) (720p)",
-      "group": "Comedy",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/comedy_central_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Comedy network."
     },
     {
       "id": "comedy-central-sweden",
@@ -16557,24 +16278,6 @@
       "description": "Live broadcast on Religious network."
     },
     {
-      "id": "dazn-1-spain",
-      "name": "DAZN 1 Spain (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/2Z2EmZF.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "dazn-3-spain",
-      "name": "DAZN 3 Spain (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/2rXsq2m.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "dazn-combat",
       "name": "DAZN Combat (684p)",
       "group": "Sports",
@@ -16935,26 +16638,8 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "discovery-family-middle-east",
-      "name": "Discovery Family Middle East (1080p)",
-      "group": "Entertainment",
-      "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "discovery-science-india",
-      "name": "Discovery Science (India) (1080p)",
-      "group": "Science",
-      "logo": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
-      "url": "http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Science network."
-    },
-    {
-      "id": "discovery-science-united-states",
-      "name": "Discovery Science (United States) (1080p)",
+      "id": "discovery-science",
+      "name": "Discovery Science (1080p)",
       "group": "Science",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
       "url": "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8",
@@ -16980,15 +16665,6 @@
       "description": "Live broadcast on Kids network."
     },
     {
-      "id": "disney-channel-france",
-      "name": "Disney Channel (France) (720p)",
-      "group": "Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "url": "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
-    },
-    {
       "id": "disney-channel-japan",
       "name": "Disney Channel (Japan)",
       "group": "Kids",
@@ -16999,10 +16675,10 @@
     },
     {
       "id": "disney-channel-united-states",
-      "name": "Disney Channel (United States) (720p)",
+      "name": "Disney Channel (United States) (720p) [Geo-blocked]",
       "group": "Kids",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
+      "url": "http://212.5.144.156:8080/disney/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
     },
@@ -17012,15 +16688,6 @@
       "group": "Kids",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
       "url": "http://5.57.74.130/Disney/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
-    },
-    {
-      "id": "disney-channel-scandinavia",
-      "name": "Disney Channel Scandinavia (360p)",
-      "group": "Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
     },
@@ -17047,16 +16714,16 @@
       "name": "Disney Junior (United States) (720p)",
       "group": "Kids",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8",
+      "url": "http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
     },
     {
       "id": "disney-xd-united-states",
-      "name": "Disney XD (United States) (720p)",
+      "name": "Disney XD (United States) (1080p)",
       "group": "Kids",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
+      "url": "http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
     },
@@ -17772,15 +17439,6 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "espnu",
-      "name": "ESPNU (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/HiBrysh.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "espnu-hd",
       "name": "ESPNU HD (720p)",
       "group": "Sports",
@@ -18051,15 +17709,6 @@
       "description": "Live broadcast on Series network."
     },
     {
-      "id": "fanduel-tv",
-      "name": "FanDuel TV (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/YPHrFU0.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "faraja-television",
       "name": "Faraja Television (1080p) [Not 24/7]",
       "group": "General",
@@ -18303,15 +17952,6 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "filmbox-action",
-      "name": "FILMBOX+ Action (720p)",
-      "group": "Movies",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "filmbox-comedy-romania",
       "name": "FILMBOX+ Comedy Romania",
       "group": "Movies",
@@ -18501,15 +18141,6 @@
       "description": "Live broadcast on Cooking network."
     },
     {
-      "id": "food-network-emea",
-      "name": "Food Network EMEA (1080p)",
-      "group": "Cooking",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Cooking network."
-    },
-    {
       "id": "for-laekker-til-love",
       "name": "For laekker til love",
       "group": "Entertainment",
@@ -18564,17 +18195,8 @@
       "description": "Live broadcast on Religious network."
     },
     {
-      "id": "fox-poland",
-      "name": "Fox (Poland)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/hSDN9YQ.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "fox-united-states",
-      "name": "Fox (United States) (1080p)",
+      "id": "fox",
+      "name": "Fox (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "http://23.237.104.27:8080/USA_FOX/index.m3u8",
@@ -18582,8 +18204,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-kbsi",
-      "name": "Fox (United States) KBSI (720p) [Not 24/7]",
+      "id": "fox-kbsi",
+      "name": "Fox KBSI (720p) [Not 24/7]",
       "group": "General",
       "logo": "/icon-192.png",
       "url": "https://live.field59.com/kbsi/kbsi1/playlist.m3u8",
@@ -18591,8 +18213,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-kcpq",
-      "name": "Fox (United States) KCPQ (1080p)",
+      "id": "fox-kcpq",
+      "name": "Fox KCPQ (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8",
@@ -18600,8 +18222,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-kdfw",
-      "name": "Fox (United States) KDFW (1080p)",
+      "id": "fox-kdfw",
+      "name": "Fox KDFW (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8",
@@ -18609,8 +18231,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-kmsp-tv",
-      "name": "Fox (United States) KMSP-TV (1080p) [Geo-blocked]",
+      "id": "fox-kmsp-tv",
+      "name": "Fox KMSP-TV (1080p) [Geo-blocked]",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8",
@@ -18618,8 +18240,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-kriv",
-      "name": "Fox (United States) KRIV (1080p)",
+      "id": "fox-kriv",
+      "name": "Fox KRIV (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8",
@@ -18627,8 +18249,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-ksaz-tv",
-      "name": "Fox (United States) KSAZ-TV (1080p)",
+      "id": "fox-ksaz-tv",
+      "name": "Fox KSAZ-TV (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8",
@@ -18636,8 +18258,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-kstu",
-      "name": "Fox (United States) KSTU (1080p)",
+      "id": "fox-kstu",
+      "name": "Fox KSTU (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8",
@@ -18645,8 +18267,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-ktbc",
-      "name": "Fox (United States) KTBC (1080p)",
+      "id": "fox-ktbc",
+      "name": "Fox KTBC (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ktbc-lgus/playlist.m3u8",
@@ -18654,8 +18276,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-kttv",
-      "name": "Fox (United States) KTTV (1080p)",
+      "id": "fox-kttv",
+      "name": "Fox KTTV (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8",
@@ -18663,8 +18285,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-kvvu-tv",
-      "name": "Fox (United States) KVVU-TV (1080p) [Geo-blocked]",
+      "id": "fox-kvvu-tv",
+      "name": "Fox KVVU-TV (1080p) [Geo-blocked]",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c57-amgplt0022/playlist.m3u8",
@@ -18672,8 +18294,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-waga-tv",
-      "name": "Fox (United States) WAGA-TV (1080p)",
+      "id": "fox-waga-tv",
+      "name": "Fox WAGA-TV (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00488-foxdigital-fox5atlantawaga-vizious-3m41r.amagi.tv/playlist/amg00488-foxdigital-fox5atlantawaga-vizious/playlist.m3u8",
@@ -18681,8 +18303,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wala-tv",
-      "name": "Fox (United States) WALA-TV (1080p) [Geo-blocked]",
+      "id": "fox-wala-tv",
+      "name": "Fox WALA-TV (1080p) [Geo-blocked]",
       "group": "General",
       "logo": "https://i.ibb.co/xtfQ8tG5/fox10news.png",
       "url": "https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8",
@@ -18690,8 +18312,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wbrc",
-      "name": "Fox (United States) WBRC (1080p) [Geo-blocked]",
+      "id": "fox-wbrc",
+      "name": "Fox WBRC (1080p) [Geo-blocked]",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8",
@@ -18699,8 +18321,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wdrb",
-      "name": "Fox (United States) WDRB (1080p)",
+      "id": "fox-wdrb",
+      "name": "Fox WDRB (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8",
@@ -18708,8 +18330,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-west",
-      "name": "Fox (United States) West (720p)",
+      "id": "fox-west",
+      "name": "Fox West (720p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "http://stream.cammonitorplus.net/1799/index.m3u8",
@@ -18717,8 +18339,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wftx-tv",
-      "name": "Fox (United States) WFTX-TV (720p)",
+      "id": "fox-wftx-tv",
+      "name": "Fox WFTX-TV (720p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8",
@@ -18726,8 +18348,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wfxt",
-      "name": "Fox (United States) WFXT (1080p) [Geo-blocked]",
+      "id": "fox-wfxt",
+      "name": "Fox WFXT (1080p) [Geo-blocked]",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8",
@@ -18735,8 +18357,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-whbq-tv",
-      "name": "Fox (United States) WHBQ-TV (1080p)",
+      "id": "fox-whbq-tv",
+      "name": "Fox WHBQ-TV (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8",
@@ -18744,8 +18366,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-whns",
-      "name": "Fox (United States) WHNS (1080p) [Geo-blocked]",
+      "id": "fox-whns",
+      "name": "Fox WHNS (1080p) [Geo-blocked]",
       "group": "General",
       "logo": "https://i.imgur.com/Fa7mQav.png",
       "url": "https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8",
@@ -18753,8 +18375,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-witi",
-      "name": "Fox (United States) WITI (1080p)",
+      "id": "fox-witi",
+      "name": "Fox WITI (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8",
@@ -18762,8 +18384,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wjbk",
-      "name": "Fox (United States) WJBK (1080p)",
+      "id": "fox-wjbk",
+      "name": "Fox WJBK (1080p)",
       "group": "General",
       "logo": "https://i.imgur.com/EL9Bwtf.png",
       "url": "https://amg00488-foxdigital-fox2detroitwjbk-vizious-v1gln.amagi.tv/playlist/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8",
@@ -18771,8 +18393,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wnyw",
-      "name": "Fox (United States) WNYW (1080p)",
+      "id": "fox-wnyw",
+      "name": "Fox WNYW (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8",
@@ -18780,8 +18402,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wttg",
-      "name": "Fox (United States) WTTG (1080p)",
+      "id": "fox-wttg",
+      "name": "Fox WTTG (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8",
@@ -18789,8 +18411,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wtvt",
-      "name": "Fox (United States) WTVT (1080p)",
+      "id": "fox-wtvt",
+      "name": "Fox WTVT (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8",
@@ -18798,8 +18420,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wtxf-tv",
-      "name": "Fox (United States) WTXF-TV (1080p)",
+      "id": "fox-wtxf-tv",
+      "name": "Fox WTXF-TV (1080p)",
       "group": "General",
       "logo": "https://i.imgur.com/fRjmk5r.png",
       "url": "https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8",
@@ -18807,8 +18429,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wvue-dt",
-      "name": "Fox (United States) WVUE-DT (1080p) [Geo-blocked]",
+      "id": "fox-wvue-dt",
+      "name": "Fox WVUE-DT (1080p) [Geo-blocked]",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8",
@@ -18816,8 +18438,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wxix-tv",
-      "name": "Fox (United States) WXIX-TV (1080p) [Geo-blocked]",
+      "id": "fox-wxix-tv",
+      "name": "Fox WXIX-TV (1080p) [Geo-blocked]",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8",
@@ -18825,8 +18447,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wxmi",
-      "name": "Fox (United States) WXMI (1080p)",
+      "id": "fox-wxmi",
+      "name": "Fox WXMI (1080p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8",
@@ -18834,8 +18456,8 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "fox-united-states-wxxv-tv",
-      "name": "Fox (United States) WXXV-TV (720p)",
+      "id": "fox-wxxv-tv",
+      "name": "Fox WXXV-TV (720p)",
       "group": "General",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "url": "https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8",
@@ -18940,15 +18562,6 @@
       "url": "https://31u.duckdns.org/hls/stream.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Animation network."
-    },
-    {
-      "id": "freeform-west",
-      "name": "Freeform West (480p)",
-      "group": "Family",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Freeform_2022_pink.svg/1920px-Freeform_2022_pink.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Family network."
     },
     {
       "id": "freetv-movies-10-stars",
@@ -19086,15 +18699,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "fx-canada",
-      "name": "FX (Canada) (720p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "fx-turkiye",
       "name": "FX (Turkiye) [Geo-blocked]",
       "group": "Undefined",
@@ -19177,10 +18781,10 @@
     },
     {
       "id": "game-show-network",
-      "name": "Game Show Network (1080p)",
+      "name": "Game Show Network (720p) [Not 24/7]",
       "group": "Entertainment",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8",
+      "url": "https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -19536,20 +19140,11 @@
       "description": "Live broadcast on Religious network."
     },
     {
-      "id": "golazo-network",
-      "name": "Golazo Network (720p)",
-      "group": "Sports",
-      "logo": "https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png",
-      "url": "https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "golf-channel-united-states",
-      "name": "Golf Channel (United States) (1080p)",
+      "name": "Golf Channel (United States) (576p)",
       "group": "Sports",
       "logo": "https://i.imgur.com/Lgux6Ik.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8",
+      "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -19986,15 +19581,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "hbo-comedy",
-      "name": "HBO Comedy (1080p)",
-      "group": "Comedy",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/HBO_Comedy_%282014%29.svg/960px-HBO_Comedy_%282014%29.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Comedy network."
-    },
-    {
       "id": "hbo-signature-latin-america",
       "name": "HBO Signature Latin America",
       "group": "Movies",
@@ -20126,15 +19712,6 @@
       "group": "Lifestyle",
       "logo": "/icon-192.png",
       "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Lifestyle network."
-    },
-    {
-      "id": "hgtv-arabia",
-      "name": "HGTV Arabia (1080p)",
-      "group": "Lifestyle",
-      "logo": "https://i.imgur.com/xJ0f09L.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Lifestyle network."
     },
@@ -20832,15 +20409,6 @@
       "description": "Live broadcast on Documentary network."
     },
     {
-      "id": "investigation-discovery-europe",
-      "name": "Investigation Discovery Europe (1080p)",
-      "group": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Documentary network."
-    },
-    {
       "id": "inwild",
       "name": "INWILD (1080p)",
       "group": "Documentary",
@@ -20881,7 +20449,7 @@
       "name": "ION TV (1080p)",
       "group": "Entertainment",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8",
+      "url": "https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -21940,10 +21508,10 @@
     },
     {
       "id": "legislative-assembly-of-ontario",
-      "name": "Legislative Assembly of Ontario",
+      "name": "Legislative Assembly of Ontario (720p)",
       "group": "Legislative",
       "logo": "https://i.imgur.com/xKXs6ER.png",
-      "url": "https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8",
+      "url": "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Legislative network."
     },
@@ -22018,15 +21586,6 @@
       "url": "https://livestream.telvue.com/lexmedia3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia3/stream1/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Legislative network."
-    },
-    {
-      "id": "lifetime",
-      "name": "Lifetime (1080p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
     },
     {
       "id": "lifetime-movies",
@@ -22686,33 +22245,6 @@
       "description": "Live broadcast on Music network."
     },
     {
-      "id": "mbc-max",
-      "name": "MBC Max (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/A02CptP.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "mbc-power",
-      "name": "MBC+ Power (1080p)",
-      "group": "Undefined",
-      "logo": "https://i.imgur.com/SWa6PX4.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Undefined network."
-    },
-    {
-      "id": "mbc-variety",
-      "name": "MBC+ Variety (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/SfA0YaR.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "mbtv",
       "name": "MBTV (720p)",
       "group": "Legislative",
@@ -22929,15 +22461,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "mezzo",
-      "name": "Mezzo (1080p)",
-      "group": "Music",
-      "logo": "https://i.imgur.com/auNdGeW.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Music network."
-    },
-    {
       "id": "mhz",
       "name": "MHZ (720p)",
       "group": "Entertainment",
@@ -23136,15 +22659,6 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "mlb-network",
-      "name": "MLB Network (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/sA5V39D.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "mma-tv",
       "name": "MMA TV (576p)",
       "group": "Sports",
@@ -23320,7 +22834,7 @@
       "name": "Moonbug Kids (1080p)",
       "group": "Kids",
       "logo": "https://i.imgur.com/auecTS3.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8",
+      "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
     },
@@ -24171,29 +23685,11 @@
       "description": "Live broadcast on Documentary network."
     },
     {
-      "id": "national-geographic-middle-east",
-      "name": "National Geographic Middle East (540p)",
-      "group": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Documentary network."
-    },
-    {
       "id": "national-geographic-wild-united-states",
       "name": "National Geographic Wild (United States) (1080p)",
       "group": "Documentary",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
       "url": "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Documentary network."
-    },
-    {
-      "id": "national-geographic-wild-middle-east",
-      "name": "National Geographic Wild Middle East (720p)",
-      "group": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Documentary network."
     },
@@ -24230,15 +23726,6 @@
       "group": "Sports",
       "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
       "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "nba-tv-canada",
-      "name": "NBA TV Canada (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/a/a4/NBA_TV_Canada_2020.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -24495,24 +23982,6 @@
       "description": "Live broadcast on Entertainment;Lifestyle network."
     },
     {
-      "id": "nbc-sports-boston",
-      "name": "NBC Sports Boston (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/NBC_Sports_Boston.png/960px-NBC_Sports_Boston.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "nbc-sports-california-plus",
-      "name": "NBC Sports California Plus (1080p) [Not 24/7]",
-      "group": "Sports",
-      "logo": "",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "nbc-sports-now",
       "name": "NBC Sports NOW (1080p)",
       "group": "Sports",
@@ -24529,15 +23998,6 @@
       "url": "https://205444.global.ssl.fastly.net/64ee8a084b935f9f8a6f8825/live_ab333a6093bc11eeb89fbd81423485b7/index.fmp4.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
-    },
-    {
-      "id": "nbclx",
-      "name": "NBCLX (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/5iT7hEa.png",
-      "url": "https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
     },
     {
       "id": "nbt-world",
@@ -24720,15 +24180,6 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "nfl-redzone",
-      "name": "NFL RedZone (1080p) [Not 24/7]",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/5lPqQj5.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "nhk-world-premium",
       "name": "NHK World Premium (720p)",
       "group": "Entertainment",
@@ -24751,7 +24202,7 @@
       "name": "NHL Network (1080p)",
       "group": "Sports",
       "logo": "https://i.imgur.com/UNZ8bef.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8",
+      "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -24779,15 +24230,6 @@
       "group": "Kids",
       "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
       "url": "https://i.mjh.nz/.r/10-nick-jr.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
-    },
-    {
-      "id": "nick-jr-bulgaria",
-      "name": "Nick Jr. (Bulgaria) (1080p)",
-      "group": "Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
     },
@@ -24828,20 +24270,11 @@
       "description": "Live broadcast on Kids network."
     },
     {
-      "id": "nick-jr-united-kingdom",
-      "name": "Nick Jr. (United Kingdom) (1080p)",
-      "group": "Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
-    },
-    {
       "id": "nick-jr-united-states",
-      "name": "Nick Jr. (United States) (1080p)",
+      "name": "Nick Jr. (United States) (720p)",
       "group": "Kids",
       "logo": "https://i.imgur.com/KT4tdQs.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8",
+      "url": "http://212.5.144.156:8080/nickjr/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
     },
@@ -24869,15 +24302,6 @@
       "group": "Kids",
       "logo": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-62bdb75c3afd1200079146a6.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
-    },
-    {
-      "id": "nick-jr-too",
-      "name": "Nick Jr. Too (540p)",
-      "group": "Kids",
-      "logo": "https://i.imgur.com/Fa9Nqt9.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr_too/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
     },
@@ -24914,15 +24338,6 @@
       "group": "Kids",
       "logo": "https://i.imgur.com/E84jnP8.png",
       "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071",
-      "quality": "HD",
-      "description": "Live broadcast on Kids network."
-    },
-    {
-      "id": "nickelodeon-norway",
-      "name": "Nickelodeon (Norway) (720p)",
-      "group": "Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/no/no/nickelodeon/nickelodeon_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Kids network."
     },
@@ -25503,15 +24918,6 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "ontario-parliamentary-network",
-      "name": "Ontario Parliamentary Network (720p)",
-      "group": "Legislative",
-      "logo": "https://i.imgur.com/xKXs6ER.png",
-      "url": "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Legislative network."
-    },
-    {
       "id": "ontario-public-access-channel",
       "name": "Ontario Public Access Channel (360p)",
       "group": "General",
@@ -25544,69 +24950,6 @@
       "group": "General",
       "logo": "https://i.imgur.com/lj9WEq8.png",
       "url": "https://cloud.odysee.live/content/0edfb4b7fb52d2d5ae30e052ce6b61d376fcd662/master.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on General network."
-    },
-    {
-      "id": "osn-family",
-      "name": "OSN Family (1080p)",
-      "group": "Family",
-      "logo": "https://i.imgur.com/UHKrdBL.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Family network."
-    },
-    {
-      "id": "osn-mezze",
-      "name": "OSN Mezze (1080p)",
-      "group": "Documentary",
-      "logo": "https://i.imgur.com/BGypWYj.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Documentary network."
-    },
-    {
-      "id": "osn-movies-action",
-      "name": "OSN Movies Action (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/uOzyKup.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "osn-movies-hollywood",
-      "name": "OSN Movies Hollywood (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/ygywH3O.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "osn-series-prime",
-      "name": "OSN Series Prime (1080p)",
-      "group": "Series",
-      "logo": "https://i.imgur.com/5UO3QHi.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Series network."
-    },
-    {
-      "id": "osn-showcase",
-      "name": "OSN Showcase (720p)",
-      "group": "General",
-      "logo": "https://i.imgur.com/o43yDem.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on General network."
-    },
-    {
-      "id": "osn-showcase-classics",
-      "name": "OSN Showcase Classics (1080p)",
-      "group": "General",
-      "logo": "https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
     },
@@ -25708,15 +25051,6 @@
       "url": "http://23.237.104.106:8080/USA_OWN/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Lifestyle network."
-    },
-    {
-      "id": "oxygen-true-crime",
-      "name": "Oxygen True Crime (720p)",
-      "group": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Documentary network."
     },
     {
       "id": "pac-12-insider",
@@ -27663,26 +26997,8 @@
       "description": "Live broadcast on Undefined network."
     },
     {
-      "id": "premier-sports-1",
-      "name": "Premier Sports 1 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/eOybZMU.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "premier-sports-2-ireland",
-      "name": "Premier Sports 2 (Ireland) (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/Fx1n84p.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "premier-sports-2-philippines",
-      "name": "Premier Sports 2 (Philippines) (1080p)",
+      "id": "premier-sports-2",
+      "name": "Premier Sports 2 (1080p)",
       "group": "Sports",
       "logo": "https://i.imgur.com/UQeXWd2.png",
       "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8",
@@ -28234,7 +27550,7 @@
       "name": "Reelz (720p)",
       "group": "Documentary",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8",
+      "url": "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Documentary network."
     },
@@ -29238,15 +28554,6 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "showtime-2",
-      "name": "Showtime 2 (480p)",
-      "group": "Movies;Series",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies;Series network."
-    },
-    {
       "id": "showtime-family-zone",
       "name": "Showtime Family Zone (720p)",
       "group": "Family",
@@ -29254,15 +28561,6 @@
       "url": "http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Family network."
-    },
-    {
-      "id": "showtime-showcase",
-      "name": "Showtime Showcase (480p)",
-      "group": "Movies",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
     },
     {
       "id": "silk-way",
@@ -29841,15 +29139,6 @@
       "description": "Live broadcast on Undefined network."
     },
     {
-      "id": "ssbc-tv",
-      "name": "SSBC TV (1080p)",
-      "group": "General",
-      "logo": "https://i.imgur.com/QpWjbMq.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on General network."
-    },
-    {
       "id": "st-lucie-public-schools",
       "name": "St Lucie Public Schools",
       "group": "Education",
@@ -30037,24 +29326,6 @@
       "url": "http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Comedy network."
-    },
-    {
-      "id": "starz-edge",
-      "name": "Starz Edge (480p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/MvH3Cz2.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "starz-encore",
-      "name": "Starz Encore (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/5ieoKO1.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
     },
     {
       "id": "starz-kids-family",
@@ -30408,15 +29679,6 @@
       "description": "Live broadcast on Religious network."
     },
     {
-      "id": "sundance-tv",
-      "name": "Sundance TV (1080p) [Not 24/7]",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "sunna-tv",
       "name": "Sunna TV (576p)",
       "group": "Undefined",
@@ -30589,10 +29851,10 @@
     },
     {
       "id": "syfy",
-      "name": "SYFY (1080p)",
+      "name": "SYFY (720p)",
       "group": "Movies;Series",
       "logo": "https://i.imgur.com/4fMWhUE.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8",
+      "url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies;Series network."
     },
@@ -30804,49 +30066,22 @@
       "description": "Live broadcast on General network."
     },
     {
-      "id": "tcm-spain",
-      "name": "TCM (Spain) (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/juCNJxd.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "tcm-united-states",
-      "name": "TCM (United States) (720p)",
+      "id": "tcm",
+      "name": "TCM (720p) [Geo-blocked]",
       "group": "Classic;Movies",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Classic;Movies network."
     },
     {
-      "id": "tcm-united-states-west",
-      "name": "TCM (United States) West (720p) [Geo-blocked]",
+      "id": "tcm-west",
+      "name": "TCM West (720p) [Geo-blocked]",
       "group": "Classic;Movies",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Classic;Movies network."
-    },
-    {
-      "id": "tcm-cinema",
-      "name": "TCM Cinema (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/fT4XxM6.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "tcm-middle-east",
-      "name": "TCM Middle East (1080p)",
-      "group": "Movies",
-      "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
     },
     {
       "id": "tct",
@@ -31308,15 +30543,6 @@
       "description": "Live broadcast on Series network."
     },
     {
-      "id": "the-filipino-channel",
-      "name": "The Filipino Channel (1080p)",
-      "group": "General",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on General network."
-    },
-    {
       "id": "the-graham-norton-show",
       "name": "The Graham Norton Show (1080p)",
       "group": "Entertainment",
@@ -31468,15 +30694,6 @@
       "url": "https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch3/video.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
-    },
-    {
-      "id": "the-movie-channel",
-      "name": "The Movie Channel (720p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
     },
     {
       "id": "the-nanny",
@@ -31708,7 +30925,7 @@
       "name": "The Weather Channel (1080p)",
       "group": "Weather",
       "logo": "https://i.imgur.com/PIaNjfa.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cw_hd/index.m3u8",
+      "url": "https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Weather network."
     },
@@ -31911,20 +31128,11 @@
       "description": "Live broadcast on Lifestyle network."
     },
     {
-      "id": "tlc-united-states",
-      "name": "TLC (United States) (1080p)",
+      "id": "tlc-united-kingdom",
+      "name": "TLC (United Kingdom) (720p)",
       "group": "Lifestyle",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Lifestyle network."
-    },
-    {
-      "id": "tlc-arabia",
-      "name": "TLC Arabia (1080p)",
-      "group": "Lifestyle",
-      "logo": "https://i.imgur.com/qcbUHtX.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8",
+      "url": "http://94.130.33.171:8089/37/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Lifestyle network."
     },
@@ -32298,24 +31506,6 @@
       "description": "Live broadcast on Music network."
     },
     {
-      "id": "travel-channel-united-states",
-      "name": "Travel Channel (United States) (1080p)",
-      "group": "Travel",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2018_Travel_Channel_logo.svg/1920px-2018_Travel_Channel_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Travel network."
-    },
-    {
-      "id": "travel-channel-emea",
-      "name": "Travel Channel EMEA (720p)",
-      "group": "Travel",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Travel network."
-    },
-    {
       "id": "traveladventure",
       "name": "Travel+Adventure (1080p)",
       "group": "Travel",
@@ -32443,10 +31633,10 @@
     },
     {
       "id": "trutv",
-      "name": "truTV (1080p)",
+      "name": "truTV (720p) [Geo-blocked]",
       "group": "General",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
       "quality": "HD",
       "description": "Live broadcast on General network."
     },
@@ -33171,6 +32361,24 @@
       "description": "Live broadcast on Music network."
     },
     {
+      "id": "udave",
+      "name": "U&Dave (1080p)",
+      "group": "Comedy",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2306.png",
+      "url": "http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8",
+      "quality": "HD",
+      "description": "Live broadcast on Comedy network."
+    },
+    {
+      "id": "ueden",
+      "name": "U&Eden (1080p)",
+      "group": "Outdoor",
+      "logo": "https://i.imgur.com/K1GKUug.png",
+      "url": "http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8",
+      "quality": "HD",
+      "description": "Live broadcast on Outdoor network."
+    },
+    {
       "id": "uctv",
       "name": "UCTV (720p) [Not 24/7]",
       "group": "Education",
@@ -33280,10 +32488,10 @@
     },
     {
       "id": "usa-network",
-      "name": "USA Network (1080p)",
+      "name": "USA Network (720p)",
       "group": "Comedy;Movies;Series;Sports",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
+      "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Comedy;Movies;Series;Sports network."
     },
@@ -33670,7 +32878,7 @@
       "name": "Vietnam Today (1080p)",
       "group": "Undefined",
       "logo": "https://i.imgur.com/xW9rY7s.png",
-      "url": "https://amagi-live.ondemandkorea.com/amgplt0456.m3u8",
+      "url": "https://live.tvon.vn/s8/hls/vntoday/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Undefined network."
     },
@@ -33781,15 +32989,6 @@
       "url": "http://91.235.165.117:8001/play/a08h/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "warner-tv-spain",
-      "name": "Warner TV (Spain) (720p)",
-      "group": "Undefined",
-      "logo": "https://i.imgur.com/QtGQR0c.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Undefined network."
     },
     {
       "id": "warner-tv-asia",
@@ -34341,15 +33540,6 @@
       "description": "Live broadcast on Undefined network."
     },
     {
-      "id": "wwe-network",
-      "name": "WWE Network (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "wwon-tv-channel-48",
       "name": "WWON-TV Channel 48",
       "group": "Entertainment",
@@ -34710,15 +33900,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "aflam-tv",
-      "name": "Aflam TV (720p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/XqQxO9J.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "afra-film",
       "name": "Afra Film",
       "group": "Movies",
@@ -34778,24 +33959,6 @@
       "group": "Movies",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
       "url": "http://212.70.131.37:8000/play/a05k",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "amc-europe-poland",
-      "name": "AMC Europe Poland (720p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "amc-europe-spain",
-      "name": "AMC Europe Spain (1080p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -35079,15 +34242,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "axn-asia-indonesia",
-      "name": "AXN Asia Indonesia (720p)",
-      "group": "Movies;Series",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-      "url": "http://103.165.207.108:8000/play/a00n/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies;Series network."
-    },
-    {
       "id": "axn-asia-vietnam",
       "name": "AXN Asia Vietnam (720p)",
       "group": "Movies;Series",
@@ -35223,42 +34377,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "bein-movies-1-premiere",
-      "name": "beIN Movies 1 Premiere (720p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/SmAq8yM.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "bein-movies-2-action",
-      "name": "beIN Movies 2 Action (720p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/jMGd93V.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "bein-movies-3-drama",
-      "name": "beIN Movies 3 Drama (720p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/STmIWSa.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "bein-movies-4-family",
-      "name": "beIN Movies 4 Family (720p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/CjFA3mj.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "bhojpuri-cinema",
       "name": "Bhojpuri Cinema (1080p)",
       "group": "Movies",
@@ -35385,29 +34503,11 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "canal-hollywood",
-      "name": "Canal Hollywood (1080p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "canal-action-europe-slovakia",
       "name": "Canal+ Action Europe Slovakia (720p)",
       "group": "Movies",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png",
       "url": "http://151.80.18.177:86/Canal+_Family_HD/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "canal-box-office",
-      "name": "Canal+ Box Office (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/RPZFpcH.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -35727,24 +34827,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "cine-emotion",
-      "name": "Cine+ Emotion (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/upYjPvc.jpeg",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "cine-frisson",
-      "name": "Cine+ Frisson (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/MwFtbnR.jpeg",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "cinear",
       "name": "Cine.Ar (1080p)",
       "group": "Movies",
@@ -35795,24 +34877,6 @@
       "group": "Movies",
       "logo": "https://i.imgur.com/2V0R0xT.png",
       "url": "http://200.115.120.1:8000/play/ca129/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "cinema-1",
-      "name": "Cinema 1 (540p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/qvfmqE1.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "cinema-2",
-      "name": "Cinema 2 (540p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/rOvgTZf.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -36285,15 +35349,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "filmbox-comedy",
-      "name": "FILMBOX+ Comedy (576p)",
-      "group": "Movies",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "filmbox-comedy-czechia",
       "name": "FILMBOX+ Comedy Czechia",
       "group": "Movies",
@@ -36308,15 +35363,6 @@
       "group": "Movies",
       "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
       "url": "http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "filmbox-emotion",
-      "name": "FILMBOX+ Emotion (720p)",
-      "group": "Movies",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -36344,15 +35390,6 @@
       "group": "Movies",
       "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
       "url": "http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "filmbox-hits",
-      "name": "FILMBOX+ Hits (1080p)",
-      "group": "Movies",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -36398,15 +35435,6 @@
       "group": "Movies",
       "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
       "url": "http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "filmbox-one",
-      "name": "FILMBOX+ One (1080p)",
-      "group": "Movies",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -37306,7 +36334,7 @@
       "name": "MBC+ Drama (1080p)",
       "group": "Movies",
       "logo": "https://i.imgur.com/lxWdjXG.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -37631,15 +36659,6 @@
       "group": "Movies;Series",
       "logo": "https://i.imgur.com/I0JJySN.png",
       "url": "http://195.184.91.188:8080/play/14/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies;Series network."
-    },
-    {
-      "id": "paramount-network-poland",
-      "name": "Paramount Network (Poland) (1080p)",
-      "group": "Movies;Series",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies;Series network."
     },
@@ -38382,15 +37401,6 @@
       "description": "Live broadcast on Entertainment;Movies;Series network."
     },
     {
-      "id": "pro-cinema",
-      "name": "Pro Cinema (576i)",
-      "group": "Movies",
-      "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "prokino",
       "name": "Prokino (360p)",
       "group": "Movies",
@@ -38423,15 +37433,6 @@
       "group": "Movies",
       "logo": "https://www.tvchinese.net/uploads/tv/qdtv3.jpg",
       "url": "http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "rai-movie",
-      "name": "Rai Movie (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/0FjxXU9.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -38572,10 +37573,10 @@
     },
     {
       "id": "servustv",
-      "name": "ServusTV (576p)",
+      "name": "ServusTV (1080p) [Geo-blocked]",
       "group": "Movies",
       "logo": "https://i.imgur.com/6W637Gn.png",
-      "url": "https://wer.hopslan.com/servuz1/index.m3u8",
+      "url": "https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -38634,24 +37635,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "sky-cinema-comedy",
-      "name": "Sky Cinema Comedy (1080p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "sky-cinema-drama",
-      "name": "Sky Cinema Drama (1080p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "sky-cinema-due",
       "name": "Sky Cinema Due",
       "group": "Movies",
@@ -38684,69 +37667,6 @@
       "group": "Movies",
       "logo": "/icon-192.png",
       "url": "http://109.169.87.42:8080/stream/2/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "sky-primafila-1",
-      "name": "Sky Primafila 1 (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/tSH7Jo8.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "sky-primafila-2",
-      "name": "Sky Primafila 2 (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/tSH7Jo8.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "sky-primafila-4",
-      "name": "Sky Primafila 4 (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/tSH7Jo8.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "sky-primafila-5",
-      "name": "Sky Primafila 5 (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/tSH7Jo8.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "sky-primafila-10",
-      "name": "Sky Primafila 10 (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/tSH7Jo8.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "sky-primafila-16",
-      "name": "Sky Primafila 16 (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/tSH7Jo8.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "sky-primafila-18",
-      "name": "Sky Primafila 18 (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/tSH7Jo8.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -38785,15 +37705,6 @@
       "url": "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Classic;Movies network."
-    },
-    {
-      "id": "somos",
-      "name": "Somos (720p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/xAyOKCB.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
     },
     {
       "id": "sonar-bangla",
@@ -38949,15 +37860,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "star-movies-middle-east",
-      "name": "Star Movies Middle East (720p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/JhT3k6R.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "star-tamil-television",
       "name": "Star Tamil Television (360p)",
       "group": "Movies",
@@ -39013,10 +37915,10 @@
     },
     {
       "id": "tamasha",
-      "name": "Tamasha (1082p)",
+      "name": "Tamasha (1080p)",
       "group": "Movies",
       "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
+      "url": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -39111,15 +38013,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "tv4-film",
-      "name": "TV4 Film (720p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "tv-21",
       "name": "TV 21 (576p)",
       "group": "Movies",
@@ -39172,24 +38065,6 @@
       "url": "https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd",
       "quality": "HD",
       "description": "Live broadcast on Movies;Series network."
-    },
-    {
-      "id": "v-film-hits",
-      "name": "V Film Hits (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/ga6EOsb.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "v-film-premiere",
-      "name": "V Film Premiere (540p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/QdFKe21.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
     },
     {
       "id": "velvet-european-movies",
@@ -39264,15 +38139,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "viju-tv1000-action-hd",
-      "name": "viju TV1000 action HD (1080p)",
-      "group": "Movies",
-      "logo": "https://i.imgur.com/TMmyuzh.png",
-      "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "viju-tv1000-russkoe",
       "name": "viju TV1000 russkoe (576p)",
       "group": "Movies",
@@ -39336,15 +38202,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "warner-tv-france",
-      "name": "Warner TV (France) (1080p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "xtrema-accion",
       "name": "Xtrema Accion",
       "group": "Movies",
@@ -39372,15 +38229,6 @@
       "description": "Live broadcast on Movies network."
     },
     {
-      "id": "xtrm",
-      "name": "XTRM (1080p)",
-      "group": "Movies",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/XTRM_Espa%C3%B1a.png/960px-XTRM_Espa%C3%B1a.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
       "id": "zb-cinema",
       "name": "ZB Cinema (1080p)",
       "group": "Classic;Movies",
@@ -39400,19 +38248,10 @@
     },
     {
       "id": "zee-aflam",
-      "name": "Zee Aflam (576p)",
+      "name": "Zee Aflam (1080p) [Geo-blocked]",
       "group": "Movies",
       "logo": "https://i.imgur.com/ZxknutA.png",
-      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "zee-bollywood",
-      "name": "Zee Bollywood (576p)",
-      "group": "Movies",
-      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
-      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8",
+      "url": "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -39431,15 +38270,6 @@
       "group": "Movies",
       "logo": "https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zsouthflix.png",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Movies network."
-    },
-    {
-      "id": "zee-talkies",
-      "name": "Zee Talkies (1080p)",
-      "group": "Movies",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
-      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Movies network."
     },
@@ -39539,132 +38369,6 @@
       "group": "Sports",
       "logo": "https://i.imgur.com/vhMPYIW.png",
       "url": "https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-eight",
-      "name": "Alkass Eight (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/ADQkn9l.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-five",
-      "name": "Alkass Five (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/6RGNGsM.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-four",
-      "name": "Alkass Four (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/iDL65Wu.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-nine",
-      "name": "Alkass Nine (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/HZmyKrS.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-one",
-      "name": "Alkass One (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/10mmlha.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-seven",
-      "name": "Alkass Seven (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/3eyHP3S.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-shoof-2",
-      "name": "Alkass SHOOF 2 (720p)",
-      "group": "Sports",
-      "logo": "https://shoof.alkass.net/assets/images/shoof2.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-shoof-3",
-      "name": "Alkass SHOOF 3 (1080p)",
-      "group": "Sports",
-      "logo": "https://shoof.alkass.net/assets/images/shoof3.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-shoof",
-      "name": "Alkass SHOOF (1080p)",
-      "group": "Sports",
-      "logo": "https://shoof.alkass.net/assets/images/shoof.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-six",
-      "name": "Alkass Six (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/CrPSPSC.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-ten",
-      "name": "Alkass Ten (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/zbWYks3.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-three",
-      "name": "Alkass Three (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/d57BdFh.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "alkass-two",
-      "name": "Alkass Two (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/8w61kFX.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "america-sports",
-      "name": "America Sports (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/GOQ9zOI.png",
-      "url": "http://200.50.155.180:8010/play/a0h0d/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -39822,227 +38526,11 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "bein-sports-1",
-      "name": "beIN Sports 1 (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/Vtk2cGI.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-1-france",
-      "name": "beIN Sports 1 France (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/Vtk2cGI.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-1-turk",
-      "name": "beIN Sports 1 Turk (1080p)",
-      "group": "Sports",
-      "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-2",
-      "name": "beIN Sports 2 (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/vUJZSvs.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "bein-sports-2-france",
       "name": "beIN Sports 2 France",
       "group": "Sports",
       "logo": "https://i.imgur.com/vUJZSvs.png",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-2-turk",
-      "name": "beIN Sports 2 Turk (1080p)",
-      "group": "Sports",
-      "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-3",
-      "name": "beIN Sports 3 (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/UYSMao3.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-3-turk",
-      "name": "beIN Sports 3 Turk (1080p)",
-      "group": "Sports",
-      "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-4",
-      "name": "beIN Sports 4 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/vwAgJNi.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-4-turk",
-      "name": "beIN Sports 4 Turk (1080p)",
-      "group": "Sports",
-      "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-5",
-      "name": "beIN Sports 5 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/2Rha5aY.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-6",
-      "name": "beIN Sports 6 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/0wBdLYb.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-7",
-      "name": "beIN Sports 7 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/iODFwZi.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-8",
-      "name": "beIN Sports 8 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/CaFEyVn.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports",
-      "name": "beIN Sports (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/RLrMBlm.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-news",
-      "name": "beIN Sports News (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/ZNjQzR5.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-xtra-1",
-      "name": "beIN Sports Xtra 1 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/O9lTxQA.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-xtra-2",
-      "name": "beIN Sports Xtra 2 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/08Y2CW1.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-xtra-3",
-      "name": "beIN Sports Xtra 3 (1080p)",
-      "group": "Sports",
-      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-xtra-4",
-      "name": "beIN Sports Xtra 4 (720p)",
-      "group": "Sports",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-xtra-5",
-      "name": "beIN Sports Xtra 5 (720p)",
-      "group": "Sports",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-xtra-6",
-      "name": "beIN Sports Xtra 6 (720p)",
-      "group": "Sports",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-xtra-7",
-      "name": "beIN Sports Xtra 7 (720p)",
-      "group": "Sports",
-      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-xtra-8",
-      "name": "beIN Sports Xtra 8 (720p)",
-      "group": "Sports",
-      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "bein-sports-xtra-9",
-      "name": "beIN Sports Xtra 9 (720p)",
-      "group": "Sports",
-      "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -40133,15 +38621,6 @@
       "group": "Sports",
       "logo": "https://i.imgur.com/0L9tW3Z.png",
       "url": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "canal-foot",
-      "name": "Canal+ Foot (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -40344,15 +38823,6 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "dazn-f1",
-      "name": "DAZN F1 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/yFCr5XX.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "dazn-heldinnen-x-pluto-tv",
       "name": "DAZN Heldinnen x Pluto TV",
       "group": "Sports",
@@ -40376,42 +38846,6 @@
       "group": "Sports",
       "logo": "https://i.imgur.com/NFsWTVp.png",
       "url": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "digi-sport-1-hd",
-      "name": "Digi Sport 1 HD (1080i)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/5zMxDYq.png",
-      "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "digi-sport-2-hd",
-      "name": "Digi Sport 2 HD (1080i)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/KWDUi3v.png",
-      "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "digi-sport-3",
-      "name": "Digi Sport 3 (576i)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/T1ci5UK.png",
-      "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "digi-sport-4",
-      "name": "Digi Sport 4 (1080i)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/Knj9I6f.png",
-      "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -40465,7 +38899,7 @@
       "name": "El-Heddaf TV (1080p)",
       "group": "Sports",
       "logo": "https://i.imgur.com/cDkIDIA.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8",
+      "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -40911,15 +39345,6 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "fox",
-      "name": "FOX (1080p)",
-      "group": "Sports",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-      "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "fox-central-guatemala",
       "name": "FOX Central Guatemala (1080p)",
       "group": "Sports",
@@ -41041,7 +39466,7 @@
       "name": "IRIB 3 (1082p)",
       "group": "Sports",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
+      "url": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -41613,24 +40038,6 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "prima-sport-4-hd",
-      "name": "Prima Sport 4 HD",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/lqaIIhc.png",
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "prima-sport-5-hd",
-      "name": "Prima Sport 5 HD (1080i)",
-      "group": "Sports",
-      "logo": "https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg",
-      "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "prima-sport-czechia",
       "name": "Prima Sport Czechia",
       "group": "Sports",
@@ -41672,15 +40079,6 @@
       "group": "Sports",
       "logo": "https://www.legaseriea.it/assets/radiotv-logo.svg",
       "url": "https://tinyurl.com/RadioTVSerieA",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "rai-sport",
-      "name": "Rai Sport (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/6PEevOM.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -41728,15 +40126,6 @@
       "url": "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Outdoor;Sports network."
-    },
-    {
-      "id": "rmc-sport-1",
-      "name": "RMC Sport 1 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/NsFTG7u.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
     },
     {
       "id": "rtsh-sport",
@@ -41802,29 +40191,11 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "sky-sport-max",
-      "name": "Sky Sport Max (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/WS3JZ4F.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "sky-sport-mix",
       "name": "Sky Sport Mix",
       "group": "Sports",
       "logo": "https://i.imgur.com/erx02nr.png",
       "url": "http://94.130.48.67:8042/stream/53/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "sky-sport-moto-gp",
-      "name": "Sky Sport Moto GP (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -41838,20 +40209,11 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "sky-sport-tennis-germany",
-      "name": "Sky Sport Tennis (Germany)",
+      "id": "sky-sport-tennis",
+      "name": "Sky Sport Tennis",
       "group": "Sports",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png",
       "url": "http://94.130.48.67:8042/stream/55/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "sky-sport-tennis-italy",
-      "name": "Sky Sport Tennis (Italy) (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -41861,15 +40223,6 @@
       "group": "Sports",
       "logo": "https://i.imgur.com/kQ6cVNx.png",
       "url": "http://94.130.48.67:8042/stream/50/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "sky-sport-uno",
-      "name": "Sky Sport Uno (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -41951,15 +40304,6 @@
       "group": "Sports",
       "logo": "/icon-192.png",
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "sport-1-ukraine",
-      "name": "Sport 1 (Ukraine) (576p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/Zjb8awW.png",
-      "url": "http://edge02.cdn.omxx.net/live/ua/ua/unit/sport_1/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -42369,78 +40713,6 @@
       "description": "Live broadcast on Sports network."
     },
     {
-      "id": "tv4-hockey",
-      "name": "TV4 Hockey (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/GZ0rLfa.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "tv4-motor",
-      "name": "TV4 Motor (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/IWEOuwZ.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "tv4-sport-live-1",
-      "name": "TV4 Sport Live 1 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/rveZPpn.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "tv4-sport-live-2",
-      "name": "TV4 Sport Live 2 (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/a59DoEM.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "tv4-sport-live-3",
-      "name": "TV4 Sport Live 3 (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/zkPpXQB.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "tv4-sport-live-4",
-      "name": "TV4 Sport Live 4 (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/KBHOg6D.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "tv4-sportkanalen",
-      "name": "TV4 Sportkanalen (720p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "tv4-tennis",
-      "name": "TV4 Tennis (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/ZW4rCG1.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
       "id": "tv-cuatro-43",
       "name": "TV Cuatro 4.3 (1080p)",
       "group": "Sports",
@@ -42509,51 +40781,6 @@
       "group": "Sports",
       "logo": "https://s4.vcdn.biz/static/f/9219528031/image.jpg",
       "url": "http://dtv.vol.net.ua/UPL-TV/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "v-sport-extra",
-      "name": "V Sport Extra (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/xwdHxtk.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "v-sport-football",
-      "name": "V Sport Football (720p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/8zupSOw.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "v-sport-golf",
-      "name": "V Sport Golf (540p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/wCw8Pmz.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "v-sport-motor",
-      "name": "V Sport Motor (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/zspl8AY.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "v-sport-vinter",
-      "name": "V Sport Vinter (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/1vtjktv.png",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Sports network."
     },
@@ -42682,69 +40909,6 @@
       "url": "https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Culture;Entertainment;Sports network."
-    },
-    {
-      "id": "ziggo-sport-2",
-      "name": "Ziggo Sport 2 (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "ziggo-sport-3",
-      "name": "Ziggo Sport 3 (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "ziggo-sport-4",
-      "name": "Ziggo Sport 4 (720p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "ziggo-sport-5",
-      "name": "Ziggo Sport 5 (720p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "ziggo-sport-6",
-      "name": "Ziggo Sport 6 (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "ziggo-sport-sd",
-      "name": "Ziggo Sport SD (1080p)",
-      "group": "Sports",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Ziggo_Sport_logo.svg/960px-Ziggo_Sport_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
-    },
-    {
-      "id": "zona-dazn",
-      "name": "Zona DAZN (1080p)",
-      "group": "Sports",
-      "logo": "https://i.imgur.com/Jop3Vip.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Sports network."
     },
     {
       "id": "1hd-music-television",
@@ -43863,33 +42027,6 @@
       "description": "Live broadcast on Music network."
     },
     {
-      "id": "eska-rock-tv",
-      "name": "Eska Rock TV (720p)",
-      "group": "Music",
-      "logo": "https://i.imgur.com/o0Fg19Q.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Music network."
-    },
-    {
-      "id": "eska-tv",
-      "name": "Eska TV (720p)",
-      "group": "Music",
-      "logo": "https://i.imgur.com/N0eH0Cg.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Music network."
-    },
-    {
-      "id": "eska-tv-extra",
-      "name": "Eska TV Extra (1080p)",
-      "group": "Music",
-      "logo": "https://i.imgur.com/pZAFshQ.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Music network."
-    },
-    {
       "id": "etv-beats",
       "name": "ETV Beats (1080p)",
       "group": "Music",
@@ -44821,7 +42958,7 @@
       "name": "M6 Music (1080p)",
       "group": "Music",
       "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
     },
@@ -44831,15 +42968,6 @@
       "group": "Music",
       "logo": "https://i.ibb.co/gb4NmNHT/M1-2025.png",
       "url": "https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Music network."
-    },
-    {
-      "id": "mad-tv",
-      "name": "Mad TV (406p)",
-      "group": "Music",
-      "logo": "https://i.imgur.com/W3sGgWd.png",
-      "url": "http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
     },
@@ -44998,10 +43126,10 @@
     },
     {
       "id": "mcm-top-france",
-      "name": "MCM Top (France) (1080p)",
+      "name": "MCM Top (France)",
       "group": "Music",
       "logo": "https://i.imgur.com/EVtWQLd.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
+      "url": "http://185.228.163.146:8000/play/a00g/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Music network."
     },
@@ -45672,8 +43800,8 @@
       "description": "Live broadcast on Music network."
     },
     {
-      "id": "one-tv-lebanon",
-      "name": "One TV (Lebanon) (720p) [Not 24/7]",
+      "id": "one-tv",
+      "name": "One TV (720p) [Not 24/7]",
       "group": "Music",
       "logo": "https://i.imgur.com/O4DuR9G.png",
       "url": "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8",
@@ -48111,15 +46239,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "13-ulica",
-      "name": "13 Ulica (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/0gCNnLq.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "16-anni-e-incinta",
       "name": "16 Anni e Incinta",
       "group": "Entertainment",
@@ -48300,15 +46419,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "alrai-tv",
-      "name": "Alrai TV (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/ZohZFuq.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "alright-tv",
       "name": "Alright! TV (1080p)",
       "group": "Entertainment",
@@ -48332,15 +46442,6 @@
       "group": "Entertainment",
       "logo": "/icon-192.png",
       "url": "https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "amc-break",
-      "name": "AMC Break (540p)",
-      "group": "Entertainment",
-      "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -48449,15 +46550,6 @@
       "group": "Entertainment",
       "logo": "https://i.imgur.com/QE0XWLh.png",
       "url": "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "antena-stars",
-      "name": "Antena Stars (576i)",
-      "group": "Entertainment",
-      "logo": "/icon-192.png",
-      "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_stars/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -48607,10 +46699,10 @@
     },
     {
       "id": "axn-white-united-states-portugal",
-      "name": "AXN White (United States) Portugal (576p)",
+      "name": "AXN White (United States) Portugal",
       "group": "Entertainment",
       "logo": "https://i.imgur.com/47IKxmt.png",
-      "url": "http://188.115.15.121:8000/play/a01u",
+      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -48778,10 +46870,10 @@
     },
     {
       "id": "c-star",
-      "name": "C Star (1080p)",
+      "name": "C Star (720p)",
       "group": "Entertainment",
       "logo": "https://i.imgur.com/w4kAX1V.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -48858,20 +46950,11 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "canal",
-      "name": "Canal+ (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/5HcyMnW.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "canale-5",
-      "name": "Canale 5 (1080p)",
+      "name": "Canale 5 [Geo-blocked]",
       "group": "Entertainment",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8",
+      "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -49380,15 +47463,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "discovery-channel-france",
-      "name": "Discovery Channel (France) (1080p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "discovery-channel-hungary",
       "name": "Discovery Channel (Hungary)",
       "group": "Entertainment",
@@ -49412,15 +47486,6 @@
       "group": "Entertainment",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
       "url": "http://102.129.186.182:81/discovery/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "discovery-channel-norway",
-      "name": "Discovery Channel (Norway) (1080p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -49592,15 +47657,6 @@
       "group": "Entertainment",
       "logo": "https://i.imgur.com/E9grXd9.png",
       "url": "https://jmp2.uk/plu-61922be835f3910007fc58f6.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "energy-spain",
-      "name": "Energy (Spain) (1080p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Energy.svg/960px-Energy.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -49794,15 +47850,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "fann",
-      "name": "Fann (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/bQWhS0W.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "fem3",
       "name": "FEM3",
       "group": "Entertainment",
@@ -49889,15 +47936,6 @@
       "group": "Entertainment",
       "logo": "",
       "url": "https://toonixhls.wns.live/hls/stream.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "fx-mexico",
-      "name": "FX (Mexico) (1080p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -50127,15 +48165,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "historia-hd",
-      "name": "Historia HD (576p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/VUy8xIG.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "hola-tv-latin-america",
       "name": "Hola! TV Latin America (720p)",
       "group": "Entertainment",
@@ -50217,15 +48246,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "hya-tv",
-      "name": "Hya TV (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/XjBIi0e.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "iertbcs-canal-82",
       "name": "IERTBCS Canal 8.2 (1080p) [Not 24/7]",
       "group": "Entertainment",
@@ -50299,10 +48319,10 @@
     },
     {
       "id": "italia-2",
-      "name": "Italia 2 (1080p)",
+      "name": "Italia 2 (480p) [Geo-blocked]",
       "group": "Entertainment",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Italia2.svg/960px-Logo_Italia2.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8",
+      "url": "https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -50388,8 +48408,8 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "k2-ukraine",
-      "name": "K2 (Ukraine) (720p)",
+      "id": "k2",
+      "name": "K2 (720p)",
       "group": "Entertainment",
       "logo": "https://i.imgur.com/NMhydr5.png",
       "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8",
@@ -50424,15 +48444,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "kanal-5-sweden",
-      "name": "Kanal 5 (Sweden) (720p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kanal_5_%26_TV5_Logo_2024.svg",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "kanal-7",
       "name": "Kanal 7 (1080p) [Not 24/7]",
       "group": "Entertainment",
@@ -50447,15 +48458,6 @@
       "group": "Entertainment",
       "logo": "https://i.imgur.com/wlfyj5l.png",
       "url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "kanal-9",
-      "name": "Kanal 9 (1080p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/df/Kanal_9_Logo_2024.svg",
-      "url": "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -50591,15 +48593,6 @@
       "group": "Entertainment",
       "logo": "https://i.imgur.com/ti5Fg5D.png",
       "url": "https://latamvdo.com:3626/hybrid/play.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "la-sexta",
-      "name": "La Sexta (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/aKV5voq.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -50761,7 +48754,7 @@
       "name": "M6 SD (1080p)",
       "group": "Entertainment",
       "logo": "https://i.imgur.com/7GVp3fW.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8",
+      "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -51045,15 +49038,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "mega-spain",
-      "name": "Mega (Spain) (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/Udrt2eK.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "megatv-yacuiba",
       "name": "MegaTV Yacuiba (720p)",
       "group": "Entertainment",
@@ -51113,24 +49097,6 @@
       "group": "Entertainment",
       "logo": "https://i.imgur.com/sgrEt9z.png",
       "url": "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "mix-bel-araby",
-      "name": "Mix Bel Araby (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/KucgM9c.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "mix-one",
-      "name": "Mix One (1080p)",
-      "group": "Entertainment",
-      "logo": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875",
-      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -51221,15 +49187,6 @@
       "group": "Entertainment",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "mtv-poland",
-      "name": "MTV (Poland) (1080p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/pl/pl/mtv/mtv_polska_hd/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -51513,15 +49470,6 @@
       "description": "Live broadcast on Entertainment network."
     },
     {
-      "id": "neox",
-      "name": "Neox (720p)",
-      "group": "Entertainment",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
       "id": "nepal-1",
       "name": "Nepal 1 (576p)",
       "group": "Entertainment",
@@ -51770,24 +49718,6 @@
       "group": "Entertainment",
       "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/One_Paschima.png",
       "url": "https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "one-tv-algeria",
-      "name": "One TV (Algeria) (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/wluVKm3.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "osn-yahala",
-      "name": "OSN Yahala (1080p)",
-      "group": "Entertainment",
-      "logo": "https://i.imgur.com/FHyYEDC.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -53515,7 +51445,7 @@
       "name": "W9 (1080p)",
       "group": "Entertainment",
       "logo": "https://i.imgur.com/reYeMuE.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -53637,29 +51567,11 @@
       "description": "Live broadcast on Entertainment;Series network."
     },
     {
-      "id": "zee-alwan-egypt",
-      "name": "Zee Alwan Egypt (576p)",
-      "group": "Entertainment;Series",
-      "logo": "https://i.imgur.com/OLuCox7.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment;Series network."
-    },
-    {
       "id": "zee-bangla-hd",
       "name": "Zee Bangla HD (720p)",
       "group": "Entertainment",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
       "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "zee-bangla-sonar",
-      "name": "Zee Bangla Sonar (576p)",
-      "group": "Entertainment",
-      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
-      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
@@ -53723,15 +51635,6 @@
       "group": "Entertainment",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TELUGU/images/LOGO_HD/LOGO_HD_image.png",
       "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8",
-      "quality": "HD",
-      "description": "Live broadcast on Entertainment network."
-    },
-    {
-      "id": "zee-tv",
-      "name": "Zee TV (576p)",
-      "group": "Entertainment",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png",
-      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_tv/index.m3u8",
       "quality": "HD",
       "description": "Live broadcast on Entertainment network."
     },
